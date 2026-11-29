@@ -11,7 +11,7 @@ I’ve spent more than three years building backend services and data pipelines.
 
 ## Selected projects
 
-### [Forecast Arena](https://github.com/JASHD12/forecast-arena)
+### [<img src="assets/marks/forecast-arena.svg" width="26" height="26" align="absmiddle" alt="">&thinsp;Forecast Arena](https://github.com/JASHD12/forecast-arena)
 
 Will tomorrow’s average German electricity price cross a given threshold? Forecast Arena asks baselines, classical models, and LLM agents for a probability. The benchmark also covers weather and Wikipedia traffic. It runs daily on GitHub Actions, records forecasts in a public, hash-chained ledger before their deadlines, and scores them as outcomes arrive.
 
@@ -24,7 +24,7 @@ I designed the benchmark and guided its implementation with AI coding agents.
 
 **[Live dashboard](https://jashd12.github.io/forecast-arena/)** · [60-second walkthrough](https://jashd12.github.io/forecast-arena/recruiters.html) · [Code tour](https://github.com/JASHD12/forecast-arena/blob/main/docs/CODE_TOUR.md)
 
-### [DataPilot](https://github.com/JASHD12/datapilot)
+### [<img src="assets/marks/datapilot.svg" width="26" height="26" align="absmiddle" alt="">&thinsp;DataPilot](https://github.com/JASHD12/datapilot)
 
 DataPilot is a workbench for historical Olist e-commerce data. In the demo, you can train delivery models on a sample of orders in your browser, enter an order to get a prediction, and inspect the passages cited in Llama 3.1 answers.
 
@@ -57,22 +57,22 @@ REST APIs, MySQL, Redis, Git, Linux, Kubernetes manifest checks, and API smoke t
 
 ![Engineering roles by month. Advantage Club software internship from January to June 2023 and developer role from July to September 2023, MAQ Software from November 2023 to November 2024, and Paytm Money from January 2025 to September 2026.](assets/experience-timeline.png)
 
-**Paytm Money · Software Engineer** · Jan 2025 – Sep 2026  
+[<img src="https://play-lh.googleusercontent.com/PU-HJirvLDD4JkGRu17_1i2LmFS2GU1OYq-LqCPe9O7Lcx78vTCTqggyTufhRX4GUenIwutEU5DS6_rgzlDwnzI=s48" width="24" height="24" align="absmiddle" alt="Paytm Money">](https://www.paytmmoney.com/) **Paytm Money · Software Engineer** · Jan 2025 – Sep 2026  
 Built Kafka ingestion and validation for portfolio data across **5M accounts** and Java/Spring Boot APIs for **100K+ monthly portfolio syncs**. Made retries idempotent in APIs handling **50K+ monthly mutual fund sell and switch orders**.
 
-**MAQ Software · Software Engineer 1** · Nov 2023 – Nov 2024  
+[<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/MAQ_Software_logo.png" width="24" height="24" align="absmiddle" alt="MAQ Software">](https://maqsoftware.com/) **MAQ Software · Software Engineer 1** · Nov 2023 – Nov 2024  
 Automated SQL Server-to-Power BI reporting with Azure Databricks, saving about **15 hours of manual work per week**. Built and tested a Python and FastAPI service for a LangChain document assistant.
 
-**Advantage Club · Software Developer** · Jul 2023 – Sep 2023  
+[<img src="https://cdn.brandfetch.io/id6QNGxq75/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&amp;t=1776841160357" width="24" height="24" align="absmiddle" alt="Advantage Club">](https://www.advantageclub.ai/) **Advantage Club · Software Developer** · Jul 2023 – Sep 2023  
 Built React survey forms and improved responsiveness on slower devices.
 
-**Advantage Club · Software Development Intern** · Jan 2023 – Jun 2023  
+[<img src="https://cdn.brandfetch.io/id6QNGxq75/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&amp;t=1776841160357" width="24" height="24" align="absmiddle" alt="Advantage Club">](https://www.advantageclub.ai/) **Advantage Club · Software Development Intern** · Jan 2023 – Jun 2023  
 Integrated services into an HR dashboard and helped cut award email processing time by **60%**.
 
 ## Education and achievements
 
-- **M.Sc. Data Science**, Philipps-Universität Marburg · Expected October 2028
-- **B.E. Computer Engineering**, Thapar Institute of Engineering & Technology · 2019–2023
+- [<img src="https://www.uni-marburg.de/favicon.ico" width="24" height="24" align="absmiddle" alt="Philipps-Universität Marburg">](https://www.uni-marburg.de/) **M.Sc. Data Science**, Philipps-Universität Marburg · Expected October 2028
+- [<img src="https://thapar.edu/images/logo.png" height="21" align="absmiddle" alt="Thapar Institute of Engineering &amp; Technology">](https://www.thapar.edu/) **B.E. Computer Engineering**, Thapar Institute of Engineering & Technology · 2019–2023
 - **Codeforces Specialist** · Global rank 433, Round 782 (Div. 2)
 - Selected for Amazon ML Summer School
 - CodeChef Data Structures and Algorithms certification
