@@ -1,8 +1,8 @@
 # Jashdeep Singh
 
-**Software engineer · M.Sc. Data Science student**
+**Software engineer · M.Sc. Data Science student at Philipps-Universität Marburg**
 
-I’ve spent more than three years building backend services and data pipelines. I’m now using that experience to build forecasting and language-model tools. I like being able to trace a result back to the data and give someone else a way to check it.
+I’ve spent more than three years building backend services and data pipelines. At Paytm Money, that meant writing Java and Spring Boot APIs to sync investment portfolios. At MAQ Software, I automated reporting in Azure Databricks and built a Python service for a LangChain document assistant. My own projects give people a way to replay a forecast or open the source behind an AI answer.
 
 **Gießen, Germany** · Open to working-student and full-time roles in AI/ML, data science, data engineering, and backend development · Open to relocating within Germany  
 [Email](mailto:jashdeep188@gmail.com) · English C1 (IELTS)
@@ -11,22 +11,21 @@ I’ve spent more than three years building backend services and data pipelines.
 
 ### [Forecast Arena](https://github.com/JASHD12/forecast-arena)
 
-Can an LLM agent beat a classical forecasting model? Forecast Arena puts them on the same questions about tomorrow, from German electricity prices to weather and Wikipedia attention. It records each forecast in a public, hash-chained ledger before the question closes and scores it when the outcome arrives.
+Will tomorrow’s average German electricity price cross a given threshold? Forecast Arena asks baselines, classical models, and LLM agents for a probability. The benchmark also covers weather and Wikipedia traffic. It runs daily on GitHub Actions, records forecasts in a public, hash-chained ledger before their deadlines, and scores them as outcomes arrive.
 
-- On a **365-day German electricity backtest**, the gradient-boosted model scored **0.1930 Brier**. The persistence baseline, which carries forward the last observed outcome, scored **0.2205**. Lower scores are better.
-- The data pipeline limits each model to information available at forecast time. Scheduled GitHub Actions run the forecasts and update the dashboard.
-- A fixed evaluation set caught truncated JSON in an LLM forecaster. I used LangGraph for agent experiments and set daily token caps.
+- In a **365-day backtest** on German day-ahead electricity prices, the gradient-boosted model had a **Brier score of 0.1930**, compared with **0.2205** for a baseline that repeats the last observed outcome. Each replay uses only the data available at forecast time.
+- A fixed evaluation set caught truncated JSON in an LLM forecaster. The **LangGraph agent** runs with explicit limits on tool calls and tokens.
 
-I designed the benchmark and directed the implementation with AI coding agents.
+I designed the benchmark and guided its implementation with AI coding agents.
 
 **[Live dashboard](https://jashd12.github.io/forecast-arena/)** · [60-second walkthrough](https://jashd12.github.io/forecast-arena/recruiters.html) · [Code tour](https://github.com/JASHD12/forecast-arena/blob/main/docs/CODE_TOUR.md)
 
 ### [DataPilot](https://github.com/JASHD12/datapilot)
 
-A workbench for exploring historical e-commerce data, trying delivery prediction models in the browser, and following generated answers back to their sources.
+DataPilot is a workbench for historical Olist e-commerce data. In the demo, you can train delivery models on a sample of orders in your browser, enter an order to get a prediction, and inspect the passages cited in Llama 3.1 answers.
 
-- Evaluated delivery models on **96,470 delivered orders** from the Olist dataset. The holdout uses later orders, and training only uses labels that were available before the cutoff.
-- Compared word and character TF-IDF on **40,423 reviews** and tested multilingual retrieval using lexical search, E5 embeddings, and reciprocal rank fusion.
+- The delivery benchmark covers **96,470 delivered orders**. It holds out later orders and trains on orders whose delivery outcomes were known by the cutoff. For late-delivery prediction, logistic regression scored **0.686 ROC-AUC**, compared with **0.479** for a random forest.
+- I compared word and character TF-IDF on **40,423 reviews**. For finding source passages, I tested keyword matching, multilingual E5 embeddings, and a combination of the two.
 
 **[Live demo](https://jashdeep-datapilot.pages.dev/)** · [Delivery benchmark](https://github.com/JASHD12/datapilot/blob/main/docs/BENCHMARKS.md) · [Research studies](https://github.com/JASHD12/datapilot#research-studies)
 
