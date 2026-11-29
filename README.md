@@ -7,6 +7,8 @@ I’ve spent more than three years building backend services and data pipelines.
 **Gießen, Germany** · Open to working-student and full-time roles in AI/ML, data science, data engineering, and backend development · Open to relocating within Germany  
 [Email](mailto:jashdeep188@gmail.com) · English C1 (IELTS)
 
+![Three figures from my work. Paytm Money portfolio APIs handle 100K+ syncs a month. Reporting automation at MAQ Software saved about 15 hours a week. DataPilot benchmarked 96,470 delivered orders.](assets/overview.png)
+
 ## Selected projects
 
 ### [Forecast Arena](https://github.com/JASHD12/forecast-arena)
@@ -18,6 +20,8 @@ Will tomorrow’s average German electricity price cross a given threshold? Fore
 
 I designed the benchmark and guided its implementation with AI coding agents.
 
+[![German electricity backtest over 365 days and 2,190 questions. Brier score was 0.1930 for gradient boosting, 0.2205 for persistence, and 0.2466 for the base rate. Lower scores are better.](assets/forecast-arena-backtest.png)](https://github.com/JASHD12/forecast-arena#what-this-shows)
+
 **[Live dashboard](https://jashd12.github.io/forecast-arena/)** · [60-second walkthrough](https://jashd12.github.io/forecast-arena/recruiters.html) · [Code tour](https://github.com/JASHD12/forecast-arena/blob/main/docs/CODE_TOUR.md)
 
 ### [DataPilot](https://github.com/JASHD12/datapilot)
@@ -26,6 +30,8 @@ DataPilot is a workbench for historical Olist e-commerce data. In the demo, you 
 
 - The delivery benchmark covers **96,470 delivered orders**. It holds out later orders and trains on orders whose delivery outcomes were known by the cutoff. For late-delivery prediction, logistic regression scored **0.686 ROC-AUC**, compared with **0.479** for a random forest.
 - I compared word and character TF-IDF on **40,423 reviews**. For finding source passages, I tested keyword matching, multilingual E5 embeddings, and a combination of the two.
+
+[![Late-delivery prediction on 19,294 held-out orders. Logistic regression scored 0.686 ROC-AUC, the majority baseline scored 0.500, and random forest scored 0.479. Higher scores are better.](assets/datapilot-delivery-benchmark.png)](https://github.com/JASHD12/datapilot/blob/main/docs/BENCHMARKS.md)
 
 **[Live demo](https://jashdeep-datapilot.pages.dev/)** · [Delivery benchmark](https://github.com/JASHD12/datapilot/blob/main/docs/BENCHMARKS.md) · [Research studies](https://github.com/JASHD12/datapilot#research-studies)
 
@@ -48,6 +54,8 @@ SQL analysis, ingestion pipelines, and reporting. [Forecast Arena SQL queries](h
 REST APIs, MySQL, Redis, Git, Linux, Kubernetes manifest checks, and API smoke tests.
 
 ## Experience
+
+![Engineering roles by month. Advantage Club software internship from January to June 2023 and developer role from July to September 2023, MAQ Software from November 2023 to November 2024, and Paytm Money from January 2025 to September 2026.](assets/experience-timeline.png)
 
 **Paytm Money · Software Engineer** · Jan 2025 – Sep 2026  
 Built Kafka ingestion and validation for portfolio data across **5M accounts** and Java/Spring Boot APIs for **100K+ monthly portfolio syncs**. Made retries idempotent in APIs handling **50K+ monthly mutual fund sell and switch orders**.
