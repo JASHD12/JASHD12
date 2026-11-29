@@ -30,6 +30,24 @@ A workbench for exploring historical e-commerce data, trying delivery prediction
 
 **[Live demo](https://jashdeep-datapilot.pages.dev/)** · [Delivery benchmark](https://github.com/JASHD12/datapilot/blob/main/docs/BENCHMARKS.md) · [Research studies](https://github.com/JASHD12/datapilot#research-studies)
 
+## Technical skills
+
+**AI and language models**  
+![LangGraph](https://img.shields.io/badge/LangGraph-503569?style=flat-square&logo=langgraph&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-503569?style=flat-square&logo=langchain&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-503569?style=flat-square&logo=claude&logoColor=white)  
+Retrieval-augmented generation, tool use, LLM evaluation, and QLoRA experiments. [Agent code](https://github.com/JASHD12/forecast-arena/blob/main/src/arena/agent/graph.py)
+
+**Machine learning and data science**  
+![Python](https://img.shields.io/badge/Python-205354?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-205354?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-205354?style=flat-square&logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-205354?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-205354?style=flat-square&logo=pytorch&logoColor=white)  
+Time-series backtesting, probability calibration, and model comparison. [DataPilot benchmarks](https://github.com/JASHD12/datapilot/blob/main/docs/BENCHMARKS.md)
+
+**Data engineering**  
+![SQL](https://img.shields.io/badge/SQL-244871?style=flat-square) ![DuckDB](https://img.shields.io/badge/DuckDB-244871?style=flat-square&logo=duckdb&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-244871?style=flat-square&logo=apachekafka&logoColor=white) ![Azure Databricks](https://img.shields.io/badge/Azure%20Databricks-244871?style=flat-square&logo=databricks&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-244871?style=flat-square)  
+SQL analysis, ingestion pipelines, and reporting. [Forecast Arena SQL queries](https://github.com/JASHD12/forecast-arena/blob/main/src/arena/analytics/sql.py)
+
+**Software engineering**  
+![Java](https://img.shields.io/badge/Java-3C4858?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-3C4858?style=flat-square&logo=cplusplus&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3C4858?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-3C4858?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-3C4858?style=flat-square&logo=react&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-3C4858?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-3C4858?style=flat-square&logo=githubactions&logoColor=white)  
+REST APIs, MySQL, Redis, Git, Linux, Kubernetes manifest checks, and API smoke tests.
+
 ## Experience
 
 **Paytm Money · Software Engineer** · Jan 2025 – Sep 2026  
@@ -43,15 +61,6 @@ Built React survey forms and improved responsiveness on slower devices.
 
 **Advantage Club · Software Development Intern** · Jan 2023 – Jun 2023  
 Integrated services into an HR dashboard and helped cut award email processing time by **60%**.
-
-## Technical skills
-
-| Area | Tools and methods |
-| --- | --- |
-| Programming and backend | Python, Java, C++, Spring Boot, FastAPI, REST APIs, MySQL, Redis, Kafka |
-| Data and ML | SQL, Azure Databricks, Power BI, scikit-learn, LightGBM, PyTorch, time-series backtesting, calibration |
-| LLM applications | LangChain, LangGraph, retrieval-augmented generation, LLM evaluation, QLoRA |
-| Testing and delivery | Git, GitHub Actions, Docker, Linux, Kubernetes manifest checks, API smoke tests |
 
 ## Education and achievements
 
