@@ -11,20 +11,21 @@ I’ve spent more than three years building backend services and data pipelines.
 
 ## Selected projects
 
-### [<img src="assets/marks/forecast-arena.svg" width="26" height="26" align="absmiddle" alt="">&thinsp;Forecast Arena](https://github.com/JASHD12/forecast-arena)
+### Forecast Arena
 
-Will tomorrow’s average German electricity price cross a given threshold? Forecast Arena asks baselines, classical models, and LLM agents for a probability. The benchmark also covers weather and Wikipedia traffic. It runs daily on GitHub Actions, records forecasts in a public, hash-chained ledger before their deadlines, and scores them as outcomes arrive.
+Can a tool-using AI agent forecast tomorrow better than a gradient-boosted model? Forecast Arena compares both against simple baselines every day on German electricity prices, weather, Wikipedia page views, exchange rates, and crypto prices. GitHub Actions records each probability in a public, hash-chained ledger before the question closes and scores it when the outcome arrives.
 
-- In a **365-day backtest** on German day-ahead electricity prices, the gradient-boosted model had a **Brier score of 0.1930**, compared with **0.2205** for a baseline that repeats the last observed outcome. Each replay uses only the data available at forecast time.
-- A fixed evaluation set caught truncated JSON in an LLM forecaster. The **LangGraph agent** runs with explicit limits on tool calls and tokens.
+**[Live dashboard](https://jashd12.github.io/forecast-arena/)** · [Leaderboard](https://jashd12.github.io/forecast-arena/leaderboard.html) · [Source code](https://github.com/JASHD12/forecast-arena) · [60-second walkthrough](https://jashd12.github.io/forecast-arena/recruiters.html) · [Code tour](https://github.com/JASHD12/forecast-arena/blob/main/docs/CODE_TOUR.md)
+
+- In a **365-day electricity backtest**, gradient boosting had a **Brier score of 0.1930** versus **0.2205** for the baseline that repeats the last observed outcome. Lower scores are better, and each replay uses only data available at forecast time.
+- A **PyTorch transformer trained from scratch** predicts the next day’s hourly German electricity prices. On 320 test days, its pinball loss was **7.26** versus **8.30** for LightGBM, and its nominal 80% prediction intervals covered **71.9%** of hours. [Transformer evaluation](https://github.com/JASHD12/forecast-arena/blob/main/docs/lab/tsfm-own-r1.md)
+- A **348-day backtest** estimated that using price forecasts to schedule a simulated home battery would save **€32 per year in spot energy costs** compared with planning from yesterday’s prices. [Battery scheduling study](https://github.com/JASHD12/forecast-arena/blob/main/docs/lab/decision-value-r1.md)
 
 I designed the benchmark and guided its implementation with AI coding agents.
 
 [![German electricity backtest over 365 days and 2,190 questions. Brier score was 0.1930 for gradient boosting, 0.2205 for persistence, and 0.2466 for the base rate. Lower scores are better.](assets/forecast-arena-backtest.png)](https://github.com/JASHD12/forecast-arena#what-this-shows)
 
-**[Live dashboard](https://jashd12.github.io/forecast-arena/)** · [60-second walkthrough](https://jashd12.github.io/forecast-arena/recruiters.html) · [Code tour](https://github.com/JASHD12/forecast-arena/blob/main/docs/CODE_TOUR.md)
-
-### [<img src="assets/marks/datapilot.svg" width="26" height="26" align="absmiddle" alt="">&thinsp;DataPilot](https://github.com/JASHD12/datapilot)
+### DataPilot
 
 DataPilot is a workbench for historical Olist e-commerce data. In the demo, you can train delivery models on a sample of orders in your browser, enter an order to get a prediction, and inspect the passages cited in Llama 3.1 answers.
 
@@ -33,7 +34,7 @@ DataPilot is a workbench for historical Olist e-commerce data. In the demo, you 
 
 [![Late-delivery prediction on 19,294 held-out orders. Logistic regression scored 0.686 ROC-AUC, the majority baseline scored 0.500, and random forest scored 0.479. Higher scores are better.](assets/datapilot-delivery-benchmark.png)](https://github.com/JASHD12/datapilot/blob/main/docs/BENCHMARKS.md)
 
-**[Live demo](https://jashdeep-datapilot.pages.dev/)** · [Delivery benchmark](https://github.com/JASHD12/datapilot/blob/main/docs/BENCHMARKS.md) · [Research studies](https://github.com/JASHD12/datapilot#research-studies)
+**[Live demo](https://jashdeep-datapilot.pages.dev/)** · [Source code](https://github.com/JASHD12/datapilot) · [Delivery benchmark](https://github.com/JASHD12/datapilot/blob/main/docs/BENCHMARKS.md) · [Research studies](https://github.com/JASHD12/datapilot#research-studies)
 
 ## Technical skills
 
@@ -57,22 +58,22 @@ REST APIs, MySQL, Redis, Git, Linux, Kubernetes manifest checks, and API smoke t
 
 ![Engineering roles by month. Advantage Club software internship from January to June 2023 and developer role from July to September 2023, MAQ Software from November 2023 to November 2024, and Paytm Money from January 2025 to September 2026.](assets/experience-timeline.png)
 
-[<img src="https://play-lh.googleusercontent.com/PU-HJirvLDD4JkGRu17_1i2LmFS2GU1OYq-LqCPe9O7Lcx78vTCTqggyTufhRX4GUenIwutEU5DS6_rgzlDwnzI=s48" width="24" height="24" align="absmiddle" alt="Paytm Money">](https://www.paytmmoney.com/) **Paytm Money · Software Engineer** · Jan 2025 – Sep 2026  
+**[Paytm Money](https://www.paytmmoney.com/) · Software Engineer** · Jan 2025 – Sep 2026  
 Built Kafka ingestion and validation for portfolio data across **5M accounts** and Java/Spring Boot APIs for **100K+ monthly portfolio syncs**. Made retries idempotent in APIs handling **50K+ monthly mutual fund sell and switch orders**.
 
-[<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/MAQ_Software_logo.png" width="24" height="24" align="absmiddle" alt="MAQ Software">](https://maqsoftware.com/) **MAQ Software · Software Engineer 1** · Nov 2023 – Nov 2024  
+**[MAQ Software](https://maqsoftware.com/) · Software Engineer 1** · Nov 2023 – Nov 2024  
 Automated SQL Server-to-Power BI reporting with Azure Databricks, saving about **15 hours of manual work per week**. Built and tested a Python and FastAPI service for a LangChain document assistant.
 
-[<img src="https://cdn.brandfetch.io/id6QNGxq75/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&amp;t=1776841160357" width="24" height="24" align="absmiddle" alt="Advantage Club">](https://www.advantageclub.ai/) **Advantage Club · Software Developer** · Jul 2023 – Sep 2023  
+**[Advantage Club](https://www.advantageclub.ai/) · Software Developer** · Jul 2023 – Sep 2023  
 Built React survey forms and improved responsiveness on slower devices.
 
-[<img src="https://cdn.brandfetch.io/id6QNGxq75/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&amp;t=1776841160357" width="24" height="24" align="absmiddle" alt="Advantage Club">](https://www.advantageclub.ai/) **Advantage Club · Software Development Intern** · Jan 2023 – Jun 2023  
+**[Advantage Club](https://www.advantageclub.ai/) · Software Development Intern** · Jan 2023 – Jun 2023  
 Integrated services into an HR dashboard and helped cut award email processing time by **60%**.
 
 ## Education and achievements
 
-- [<img src="https://www.uni-marburg.de/favicon.ico" width="24" height="24" align="absmiddle" alt="Philipps-Universität Marburg">](https://www.uni-marburg.de/) **M.Sc. Data Science**, Philipps-Universität Marburg · Expected October 2028
-- [<img src="https://thapar.edu/images/logo.png" height="21" align="absmiddle" alt="Thapar Institute of Engineering &amp; Technology">](https://www.thapar.edu/) **B.E. Computer Engineering**, Thapar Institute of Engineering & Technology · 2019–2023
+- **M.Sc. Data Science**, [Philipps-Universität Marburg](https://www.uni-marburg.de/) · Expected October 2028
+- **B.E. Computer Engineering**, [Thapar Institute of Engineering & Technology](https://www.thapar.edu/) · 2019–2023
 - **Codeforces Specialist** · Global rank 433, Round 782 (Div. 2)
 - Selected for Amazon ML Summer School
 - CodeChef Data Structures and Algorithms certification
