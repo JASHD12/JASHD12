@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="322" height="210" viewBox="0 0 322 210" role="img" aria-labelledby="t d">
+  <title id="t">DataPilot</title><desc id="d">19,294 held-out e-commerce orders. ROC-AUC · higher is better. Logistic regression 0.686, Random forest 0.479.</desc>
+  <rect x=".5" y=".5" width="321" height="209" rx="12" fill="#F6EDDD" stroke="#D7C8B4"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#36271E">
+    <text x="19" y="24" fill="#684E3D" font-size="10.5" font-weight="bold" letter-spacing="1.2">APPLIED MACHINE LEARNING</text>
+    <text x="17" y="58" font-family="DejaVu Serif, Georgia, serif" font-size="32">DataPilot</text>
+    <text x="19" y="83" font-size="15">19,294 held-out e-commerce orders</text>
+    <path d="M19 95H303" stroke="#D7C8B4"/>
+    <text x="19" y="115" fill="#684E3D" font-size="12">ROC-AUC · higher is better</text>
+    <text x="19" y="138" font-size="12">Logistic regression</text>
+    <rect x="147" y="130" width="64.48" height="7" rx="3" fill="#A24924"/>
+    <text x="302" y="138" text-anchor="end" font-size="13" font-weight="bold">0.686</text>
+    <text x="19" y="160" font-size="12">Random forest</text>
+    <rect x="147" y="152" width="45.03" height="7" rx="3" fill="#8A7769"/>
+    <text x="302" y="160" text-anchor="end" font-size="13" font-weight="bold">0.479</text>
+    <path d="M19 174H303" stroke="#D7C8B4"/>
+    <text x="19" y="196" font-size="14" font-weight="bold">Train a delivery model</text>
+    <path d="M285 191h15m-5-5 5 5-5 5" fill="none" stroke="#36271E" stroke-width="1.6"/>
+  </g>
+</svg>
