@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" width="640" height="170" role="img" aria-labelledby="title desc">
+  <title id="title">One settled Forecast Arena question</title>
+  <desc id="desc">For 7 December 2026, the ML model gave an 86% chance that the average German day-ahead electricity price would exceed 239 euros per megawatt-hour. The tool-using AI agent gave 60%. The observed price was 352.60 euros per megawatt-hour.</desc>
+  <rect width="640" height="170" rx="12" fill="#102c36"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="21" y="25" fill="#a9cdd1" font-size="13">GERMAN DAY-AHEAD ELECTRICITY  /  7 DEC 2026</text>
+    <text x="20" y="54" fill="#ffffff" font-size="22" font-weight="bold">Would the daily average exceed €239/MWh?</text>
+    <path d="M21 69H619" stroke="#37545c"/>
+    <g fill="#f1f6f6" font-size="16">
+      <text x="21" y="104">ML model</text>
+      <text x="21" y="141">Tool-using agent</text>
+    </g>
+    <g fill="#38535c">
+      <rect x="165" y="92" width="160" height="12" rx="4"/>
+      <rect x="165" y="129" width="160" height="12" rx="4"/>
+    </g>
+    <rect x="165" y="92" width="137.6" height="12" rx="4" fill="#79dfcc"/>
+    <rect x="165" y="129" width="96" height="12" rx="4" fill="#9bbfe7"/>
+    <g fill="#ffffff" font-size="19" font-weight="bold">
+      <text x="337" y="105">86%</text>
+      <text x="337" y="142">60%</text>
+    </g>
+    <path d="M405 83V150" stroke="#526970"/>
+    <text x="426" y="99" fill="#b9d6da" font-size="15">Observed average</text>
+    <text x="425" y="131" fill="#ffffff" font-size="31" font-weight="bold">€352.60</text>
+    <text x="426" y="151" fill="#b9d6da" font-size="14">per MWh</text>
+  </g>
+</svg>
