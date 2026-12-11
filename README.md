@@ -1,8 +1,8 @@
 # Software engineering and applied machine learning
 
-I’m **Jashdeep Singh**, a software engineer and M.Sc. Data Science student at Philipps-Universität Marburg. At Paytm Money, I built APIs for **100K+ portfolio syncs a month**.
+I’m **Jashdeep Singh**, a software engineer. At Paytm Money, I built APIs for **100K+ portfolio syncs a month**.
 
-**Open to software development, AI/ML, and data science roles** · Working student or full-time · Gießen, Germany · [Email me](mailto:jashdeep188@gmail.com)
+**Open to software development, AI/ML, and data science roles** · Working student or full-time · [Email me](mailto:jashdeep188@gmail.com)
 
 <a href="https://jashd12.github.io/forecast-arena/"><img src="assets/forecast-project.svg" width="322" alt="Explore Forecast Arena. In a 365-day electricity backtest, gradient boosting scored 0.1930 Brier loss against 0.2205 for the last-outcome baseline."></a>
 <a href="https://jashdeep-datapilot.pages.dev/#models"><img src="assets/delivery-project.svg" width="322" alt="Train a model in DataPilot. On 19,294 held-out orders, logistic regression scored 0.686 ROC-AUC against 0.479 for the random forest."></a>
