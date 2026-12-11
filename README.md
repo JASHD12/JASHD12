@@ -44,7 +44,6 @@ Built React survey forms for slower devices. Earlier, as a **Software Developmen
 
 ## Education and tools
 
-**M.Sc. Data Science**, Philipps-Universität Marburg · Expected Oct 2028  
 **B.E. Computer Engineering**, Thapar Institute of Engineering & Technology · 2019–2023
 
 **ML and data** · Python, SQL, scikit-learn, PyTorch, LightGBM, LangGraph, DuckDB, Azure Databricks  
