@@ -36,20 +36,27 @@ The research workspace lets you inspect the passages behind Llama 3.1 answers. A
 **Paytm Money · Software Engineer** · Jan 2025 – Sep 2026  
 • LLM features for a 6M+-user app: Built OpenAI and Gemini (Vertex AI) services that turn messy PDFs into
 schema-validated JSON, rejecting malformed output before it reaches product APIs.
+
 • MCP tool servers: Let LLM agents call internal APIs safely by exposing 5+ of them as typed MCP tools, with response
 caching, per-call cost tracking and fallback to a second model, so a provider outage never reached users.
+
 • Microservice design: Shipped 10 new microservice features end to end: wrote HLD and LLD (API contracts, data model,
 sync gRPC or async SQS/Kafka), then built and ran them on AWS (EC2, ECS, Lambda, Step Functions).
+
 • Core services: Owned Spring Boot sync services (100K+ a month, partner APIs, Redis caching), idempotent order APIs
 (50K+ a month) and Kafka streaming checks for 5M accounts; primary on-call, ETL automation.
+
 Tech: Java, Spring Boot, Go, Kafka, Spark, gRPC, GraphQL, Redis, Cassandra, EKS, SQS, Step Functions
 
 **MAQ Software · Software Engineer 1** · Nov 2023 – Nov 2024  
 • RAG chatbot for apps with 1M+ users: Shipped a production LangChain chatbot for US clients that cites the passage
 behind every answer, traces each LLM step and blocks jailbreak prompts with guardrails.
+
 • Analytics agent: Gave client teams self-serve answers from their data: an LLM agent acting through client APIs, with one
 interface over two LLM providers (Claude, OpenAI) and a 30-question CI eval that blocks bad deploys.
+
 • Lakehouse and support: Designed Databricks and Power BI pipelines (15 hours a week saved), fixed client issues.
+
 Tech: Python, FastAPI, LangChain, Django, Flask, MongoDB, Azure Databricks, Delta Lake, MLflow, Azure
 
 **Advantage Club · Software Developer** · Jul – Sep 2023  
