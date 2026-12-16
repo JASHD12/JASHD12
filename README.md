@@ -2,7 +2,7 @@
 
 I’m **Jashdeep Singh**, a software engineer with 3+ years building backend services and AI applications in Java, Go and Python. At Paytm Money, I owned services that handled **100,000+ portfolio syncs a month**.
 
-**Open to full-time roles in India and Germany** in software engineering, ML and data science. I’m also open to working student roles in Germany. [Email me](mailto:jashdeep188@gmail.com)
+**Open to full-time roles in India and Germany** in software engineering, AI, ML and data science. I’m also open to working student roles in Germany. [Email me](mailto:jashdeep188@gmail.com)
 
 <p align="center"><a href="https://jashd12.github.io/forecast-arena/"><img src="assets/forecast-project.svg" width="345" alt="Explore Forecast Arena. On 276 replayed electricity questions, Brier scores were 0.2486 for Qwen, 0.2378 after QLoRA and 0.1663 for gradient boosting. Lower is better."></a> <a href="https://jash700-datapilot-api.hf.space/"><img src="assets/delivery-project.svg" width="345" alt="Open DataPilot. In a historical sample of 400 orders, reviewing the 40 shortest delivery promises surfaced six of eleven late orders. Logistic regression surfaced one."></a></p>
 
