@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="322" height="210" viewBox="0 0 322 210" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="322" height="230" viewBox="0 0 322 230" role="img" aria-labelledby="t d">
   <title id="t">DataPilot delivery analyst</title>
   <desc id="d">In a historical sample of 400 Olist orders, 11 arrived late. With 40 slots, the shortest-promise rule found six late deliveries and logistic regression found one.</desc>
-  <rect x=".5" y=".5" width="321" height="209" rx="12" fill="#F2F6FF" stroke="#C1D0EB"/>
+  <rect x=".5" y=".5" width="321" height="229" rx="12" fill="#F2F6FF" stroke="#C1D0EB"/>
   <g font-family="DejaVu Sans, Arial, sans-serif" fill="#111E3A">
     <text x="19" y="24" fill="#3454A7" font-size="10.5" font-weight="bold" letter-spacing="1.2">DELIVERY OPERATIONS</text>
-    <text x="17" y="58" font-family="DejaVu Serif, Georgia, serif" font-size="32">DataPilot</text>
+    <text x="17" y="58" font-family="DejaVu Serif, Georgia, serif" font-size="31">DataPilot</text>
     <g transform="translate(261 19)" stroke="#305CE8" stroke-linejoin="round" stroke-width="1.7">
       <path d="M2 11 21 1 40 11 21 21Z" fill="#E0E9FF"/>
       <path d="M2 11 21 21V42L2 32Z" fill="#BCD1FF"/>
@@ -13,21 +13,41 @@
       <path d="m7 25 6 3" fill="none" stroke-linecap="round"/>
     </g>
     <text x="19" y="83" font-size="15">Which 40 orders should we review?</text>
-    <path d="M19 95H303M19 174H303" stroke="#C1D0EB"/>
-    <text x="19" y="115" fill="#465C7E" font-size="12">Late deliveries found in a 400-order sample</text>
+    <path d="M19 95H303M19 194H303" stroke="#C1D0EB"/>
+    <text x="19" y="115" fill="#465C7E" font-size="12">Late deliveries found among 400 past orders</text>
     <g font-size="12">
-      <text x="19" y="138">Shortest promise</text>
-      <text x="19" y="160">Logistic regression</text>
+      <text x="19" y="142">Shortest promise</text>
+      <text x="19" y="173">Logistic regression</text>
     </g>
-    <g fill="none" stroke-linecap="round" stroke-width="7">
-      <path stroke="#C5D3EC" d="M147 134H242M147 156H242"/>
-      <path stroke="#305CE8" d="M147 134H195.64M147 156H149.27"/>
+    <g fill="#C5D3EC">
+      <rect x="144" y="132" width="6.5" height="12" rx="1.7" fill="#305CE8"/>
+      <rect x="153" y="132" width="6.5" height="12" rx="1.7" fill="#305CE8"/>
+      <rect x="162" y="132" width="6.5" height="12" rx="1.7" fill="#305CE8"/>
+      <rect x="171" y="132" width="6.5" height="12" rx="1.7" fill="#305CE8"/>
+      <rect x="180" y="132" width="6.5" height="12" rx="1.7" fill="#305CE8"/>
+      <rect x="189" y="132" width="6.5" height="12" rx="1.7" fill="#305CE8"/>
+      <rect x="198" y="132" width="6.5" height="12" rx="1.7"/>
+      <rect x="207" y="132" width="6.5" height="12" rx="1.7"/>
+      <rect x="216" y="132" width="6.5" height="12" rx="1.7"/>
+      <rect x="225" y="132" width="6.5" height="12" rx="1.7"/>
+      <rect x="234" y="132" width="6.5" height="12" rx="1.7"/>
+      <rect x="144" y="163" width="6.5" height="12" rx="1.7" fill="#305CE8"/>
+      <rect x="153" y="163" width="6.5" height="12" rx="1.7"/>
+      <rect x="162" y="163" width="6.5" height="12" rx="1.7"/>
+      <rect x="171" y="163" width="6.5" height="12" rx="1.7"/>
+      <rect x="180" y="163" width="6.5" height="12" rx="1.7"/>
+      <rect x="189" y="163" width="6.5" height="12" rx="1.7"/>
+      <rect x="198" y="163" width="6.5" height="12" rx="1.7"/>
+      <rect x="207" y="163" width="6.5" height="12" rx="1.7"/>
+      <rect x="216" y="163" width="6.5" height="12" rx="1.7"/>
+      <rect x="225" y="163" width="6.5" height="12" rx="1.7"/>
+      <rect x="234" y="163" width="6.5" height="12" rx="1.7"/>
     </g>
     <g text-anchor="end" font-size="13" font-weight="bold">
-      <text x="302" y="138">6 of 11</text>
-      <text x="302" y="160">1 of 11</text>
+      <text x="302" y="142" fill="#234CCE">6 of 11</text>
+      <text x="302" y="173">1 of 11</text>
     </g>
-    <text x="19" y="196" fill="#234CCE" font-size="14" font-weight="bold">Ask the live analyst</text>
-    <path d="M285 191h15m-5-5 5 5-5 5" fill="none" stroke="#234CCE" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="19" y="216" fill="#234CCE" font-size="14" font-weight="bold">Ask the live analyst</text>
+    <path d="M285 211h15m-5-5 5 5-5 5" fill="none" stroke="#234CCE" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>

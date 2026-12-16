@@ -1,20 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="322" height="210" viewBox="0 0 322 210" role="img" aria-labelledby="t d">
-  <title id="t">Forecast Arena</title><desc id="d">365-day German electricity backtest. Brier score · lower is better. Gradient boosting 0.1930, Last outcome 0.2205.</desc>
-  <rect x=".5" y=".5" width="321" height="209" rx="12" fill="#112F3B" stroke="#395862"/>
-  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#FCFAF3">
-    <text x="19" y="24" fill="#B5D3D5" font-size="10.5" font-weight="bold" letter-spacing="1.2">PROBABILISTIC FORECASTING</text>
-    <text x="17" y="58" font-family="DejaVu Serif, Georgia, serif" font-size="32">Forecast Arena</text>
-    <text x="19" y="83" font-size="15">365-day German electricity backtest</text>
-    <path d="M19 95H303" stroke="#395862"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="322" height="230" viewBox="0 0 322 230" role="img" aria-labelledby="t d">
+  <title id="t">Forecast Arena · German electricity prices</title>
+  <desc id="d">On 276 replayed questions, Brier scores were 0.2486 for Qwen2.5-1.5B, 0.2378 after QLoRA and 0.1663 for gradient boosting. Lower is better. The live leaderboard tracks separate forecasts.</desc>
+  <rect x=".5" y=".5" width="321" height="229" rx="12" fill="#102F3B" stroke="#385A66"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#F6FAFF">
+    <text x="19" y="24" fill="#9FE6DB" font-size="10.5" font-weight="bold" letter-spacing="1.2">PROBABILITY FORECASTS</text>
+    <text x="17" y="58" font-family="DejaVu Serif, Georgia, serif" font-size="31">Forecast Arena</text>
+    <g transform="translate(261 19)" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M1 4V40H42" fill="none" stroke="#628B97" stroke-width="1.5"/>
+      <path d="M6 28L15 17 24 23 38 7V22L24 33 15 26 6 34Z" fill="#215A65"/>
+      <path d="M6 31L15 21 24 28 38 14" stroke="#83DFCA" stroke-width="2.3" fill="none"/>
+      <circle cx="38" cy="14" r="3.1" fill="#83DFCA"/>
+    </g>
+    <text x="19" y="83" font-size="15">276 electricity questions replayed</text>
+    <path d="M19 95H303M19 194H303" stroke="#395C68"/>
     <text x="19" y="115" fill="#B5D3D5" font-size="12">Brier score · lower is better</text>
-    <text x="19" y="138" font-size="12">Gradient boosting</text>
-    <rect x="147" y="130" width="72.57" height="7" rx="3" fill="#83DFCA"/>
-    <text x="302" y="138" text-anchor="end" font-size="13" font-weight="bold">0.1930</text>
-    <text x="19" y="160" font-size="12">Last outcome</text>
-    <rect x="147" y="152" width="82.91" height="7" rx="3" fill="#7699A5"/>
-    <text x="302" y="160" text-anchor="end" font-size="13" font-weight="bold">0.2205</text>
-    <path d="M19 174H303" stroke="#395862"/>
-    <text x="19" y="196" font-size="14" font-weight="bold">Explore the live forecasts</text>
-    <path d="M285 191h15m-5-5 5 5-5 5" fill="none" stroke="#FCFAF3" stroke-width="1.6"/>
+    <g font-size="12">
+      <text x="19" y="137">Qwen2.5-1.5B</text>
+      <text x="19" y="158">Qwen + QLoRA</text>
+      <text x="19" y="179">Gradient boosting</text>
+    </g>
+    <g fill="#89AEBF">
+      <rect x="144" y="129" width="95.46" height="8" rx="3"/>
+      <rect x="144" y="150" width="91.32" height="8" rx="3" fill="#B2CDE1"/>
+      <rect x="144" y="171" width="63.86" height="8" rx="3" fill="#83DFCA"/>
+    </g>
+    <g text-anchor="end" font-size="13" font-weight="bold">
+      <text x="302" y="137">0.2486</text>
+      <text x="302" y="158">0.2378</text>
+      <text x="302" y="179" fill="#83DFCA">0.1663</text>
+    </g>
+    <text x="19" y="216" fill="#9FE6DB" font-size="14" font-weight="bold">Explore the live forecasts</text>
+    <path d="M285 211h15m-5-5 5 5-5 5" fill="none" stroke="#9FE6DB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>

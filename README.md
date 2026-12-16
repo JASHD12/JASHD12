@@ -1,71 +1,65 @@
 # Software engineering, applied AI and machine learning
 
-I’m **Jashdeep Singh**, a software engineer. At Paytm Money, I built APIs for **100K+ portfolio syncs a month**.
+I’m **Jashdeep Singh**, a software engineer with 3+ years building backend services and AI applications in Java, Go and Python. At Paytm Money, I owned services that handled **100,000+ portfolio syncs a month**.
 
-**Open to software development, AI/ML, and data science roles** · Working student or full-time · [Email me](mailto:jashdeep188@gmail.com)
+**Open to full-time roles in India and Germany** in software engineering, ML and data science. I’m also open to working student roles in Germany. [Email me](mailto:jashdeep188@gmail.com)
 
-<a href="https://jashd12.github.io/forecast-arena/"><img src="assets/forecast-project.svg" width="322" alt="Explore Forecast Arena. In a 365-day electricity backtest, gradient boosting scored 0.1930 Brier loss against 0.2205 for the last-outcome baseline."></a>
-<a href="https://jash700-datapilot-api.hf.space/"><img src="assets/delivery-project.svg" width="322" alt="Open DataPilot. At a review limit of 40 orders, the shortest delivery promise surfaced six late orders and logistic regression surfaced one."></a>
+<p align="center"><a href="https://jashd12.github.io/forecast-arena/"><img src="assets/forecast-project.svg" width="345" alt="Explore Forecast Arena. On 276 replayed electricity questions, Brier scores were 0.2486 for Qwen, 0.2378 after QLoRA and 0.1663 for gradient boosting. Lower is better."></a> <a href="https://jash700-datapilot-api.hf.space/"><img src="assets/delivery-project.svg" width="345" alt="Open DataPilot. In a historical sample of 400 orders, reviewing the 40 shortest delivery promises surfaced six of eleven late orders. Logistic regression surfaced one."></a></p>
 
-## Forecast Arena
+## [Forecast Arena](https://github.com/JASHD12/forecast-arena)
 
-**Would the German day-ahead electricity price average more than €239/MWh?** Both forecasters logged their probabilities before the result came in. Open the chart to compare their answers and inspect the original forecast.
+**Can an AI agent beat a forecasting model?** Each day, both forecast the same events, from German electricity prices to tomorrow’s weather. Each model sees only data available at prediction time. A public, hash-chained log records forecasts before outcomes arrive.
 
-[![Forecast for 7 December 2026. The ML model assigned an 86% probability and the tool-using agent assigned 60%. The observed daily average was €352.60/MWh.](assets/forecast-arena-case.svg)](https://jashd12.github.io/forecast-arena/questions/power-mean_gt-DE_LU-2026-12-07-v2.html)
+- Track the [live leaderboard](https://jashd12.github.io/forecast-arena/leaderboard.html) or explore the [public dataset](https://huggingface.co/datasets/Jash700/forecast-arena) in the [Hugging Face Space](https://huggingface.co/spaces/Jash700/forecast-arena) with SQL and five read-only MCP tools.
+- In an [offline replay](https://github.com/JASHD12/forecast-arena/blob/main/docs/lab/qlora-r1.md) of 276 German electricity questions, [QLoRA tuning](https://huggingface.co/Jash700/forecast-arena-qwen2.5-1.5b-qlora) lowered Qwen2.5-1.5B’s Brier score from 0.2486 to 0.2378. Gradient boosting had the lowest error at **0.1663**.
 
-I designed the benchmark and guided its implementation with AI coding agents. It runs daily across five topics. The power model turns 28 days of price history into calibrated probabilities. The LangGraph agent can retrieve earlier questions and consult tools within a fixed budget. [Power model](https://github.com/JASHD12/forecast-arena/blob/main/src/arena/forecasters/ml_power.py) · [Agent code](https://github.com/JASHD12/forecast-arena/blob/main/src/arena/agent/graph.py)
+I designed the benchmark and experiments, then [reviewed the code written by AI agents](https://github.com/JASHD12/forecast-arena/blob/main/docs/HOW_THIS_WAS_BUILT.md).
 
-On 320 test days, a PyTorch transformer trained from scratch had lower quantile loss than LightGBM (**7.26 vs. 8.30**). When each model scheduled a simulated home battery, their estimated annual savings were within about **€1** of each other. [Transformer study](https://github.com/JASHD12/forecast-arena/blob/main/docs/lab/tsfm-own-r1.md) · [Live leaderboard](https://jashd12.github.io/forecast-arena/leaderboard.html)
+<details>
+<summary>Did better forecasts save money?</summary>
 
-## DataPilot
+On 320 test days, a PyTorch transformer trained from scratch achieved lower quantile loss than LightGBM (7.26 vs. 8.30). When the forecasts controlled a simulated home battery, their estimated annual savings differed by **about €1**. [Read the battery study](https://github.com/JASHD12/forecast-arena/blob/main/docs/lab/tsfm-own-r1.md)
 
-**If you can review only 40 orders, which 40 do you choose?** On a sample of 400 historical Olist orders, sorting by the shortest promised delivery time surfaced **6 of 11 late deliveries**. Logistic regression surfaced **1**. [Change the review limit](https://jash700-datapilot-api.hf.space/) to see how the comparison changes.
+</details>
 
-[![Blue marks show late deliveries among the first 40 orders in each queue. Shortest promise found six and logistic regression found one.](assets/datapilot-queues.svg)](https://jash700-datapilot-api.hf.space/)
+## [DataPilot](https://github.com/JASHD12/datapilot)
 
-The analyst uses FastAPI and LangGraph to select from six tools. You can inspect the DuckDB query behind a count or the passage behind a citation. On 300 synthetic test questions, a rules-based planner matched **270** expected tool plans, compared with **185** for a LoRA-tuned Qwen model. The live app uses the rules.
+**Which 40 of 400 orders should a team review first?** In a historical Olist sample, reviewing the shortest delivery promises first caught **6 of 11 late orders**. Ranking by logistic regression caught **1**. [Change the review limit](https://jash700-datapilot-api.hf.space/) to compare the queues.
 
-[Live demo](https://jash700-datapilot-api.hf.space/) · [Evaluation dashboard](https://jash700-datapilot-api.hf.space/#evaluations) · [Planner experiment](https://github.com/JASHD12/datapilot/blob/main/docs/PLANNER_MODEL.md) · [Source code](https://github.com/JASHD12/datapilot)
+- The [analyst](https://github.com/JASHD12/datapilot/blob/main/docs/ANALYST.md) uses FastAPI and LangGraph to choose from six tools. Inspect the DuckDB query behind a count or the passage retrieved by multilingual search.
+- I kept the [rules-based planner](https://github.com/JASHD12/datapilot/blob/main/docs/PLANNER_MODEL.md) in the app. It matched **270 of 300** expected tool plans on synthetic test questions, compared with **185** for LoRA-tuned Qwen2.5-0.5B.
+
+<details>
+<summary>See where late orders appeared in each queue</summary>
+
+[![Late orders appear at positions 7, 11, 23, 27, 34 and 38 for the shortest promise and at position 22 for logistic regression.](assets/datapilot-queues.svg)](https://jash700-datapilot-api.hf.space/)
+
+The 400 orders come from a [chronological test set](https://github.com/JASHD12/datapilot/blob/main/docs/BENCHMARKS.md). The simulation measures what a reviewer would see. It cannot establish how many delays a review would prevent. [Evaluation dashboard](https://jash700-datapilot-api.hf.space/#evaluations)
+
+</details>
 
 ## Engineering experience
 
-![Engineering timeline from the Advantage Club internship and developer role in 2023, through MAQ Software in 2023–2024, to Paytm Money in 2025–2026.](assets/experience-timeline.png)
+### Paytm Money · Software Engineer · Jan 2025 – Sep 2026
 
-**Paytm Money · Software Engineer** · Jan 2025 – Sep 2026  
-• LLM features for a 6M+-user app: Built OpenAI and Gemini (Vertex AI) services that turn messy PDFs into
-schema-validated JSON, rejecting malformed output before it reaches product APIs.
+- Made order APIs safe to retry for **50,000+ monthly orders** and built Kafka consumers that validated events for 5 million accounts.
+- Built text-to-SQL tools for two teams and exposed 5+ internal APIs to AI agents through MCP servers with caching and fallback.
+- Shipped ten features on AWS EKS and handled on-call incidents and rollbacks for Spring Boot and Go services.
 
-• MCP tool servers: Let LLM agents call internal APIs safely by exposing 5+ of them as typed MCP tools, with response
-caching, per-call cost tracking and fallback to a second model, so a provider outage never reached users.
+### MAQ Software · Software Engineer 1 · Nov 2023 – Nov 2024
 
-• Microservice design: Shipped 10 new microservice features end to end: wrote HLD and LLD (API contracts, data model,
-sync gRPC or async SQS/Kafka), then built and ran them on AWS (EC2, ECS, Lambda, Step Functions).
+- Shipped a FastAPI and LangChain chatbot that cited its sources. Built an agent using Claude and OpenAI with a 30-question CI check to block regressions.
+- Shipped 5+ ML models with PyTorch and Hugging Face, tracking experiments in MLflow.
+- Saved **15 hours a week** by automating reporting with PySpark on Azure Databricks.
 
-• Core services: Owned Spring Boot sync services (100K+ a month, partner APIs, Redis caching), idempotent order APIs
-(50K+ a month) and Kafka streaming checks for 5M accounts; primary on-call, ETL automation.
+### Advantage Club · Software Developer · Jan 2023 – Sep 2023
 
-Tech: Java, Spring Boot, Go, Kafka, Spark, gRPC, GraphQL, Redis, Cassandra, EKS, SQS, Step Functions
+- Joined as an intern and continued full-time. Cut award email processing time by **60%** with Python parsing and React forms.
 
-**MAQ Software · Software Engineer 1** · Nov 2023 – Nov 2024  
-• RAG chatbot for apps with 1M+ users: Shipped a production LangChain chatbot for US clients that cites the passage
-behind every answer, traces each LLM step and blocks jailbreak prompts with guardrails.
+## Education and competitive programming
 
-• Analytics agent: Gave client teams self-serve answers from their data: an LLM agent acting through client APIs, with one
-interface over two LLM providers (Claude, OpenAI) and a 30-question CI eval that blocks bad deploys.
+**B.E. in Computer Engineering** · Thapar Institute of Engineering & Technology · 2019–2023
 
-• Lakehouse and support: Designed Databricks and Power BI pipelines (15 hours a week saved), fixed client issues.
+Codeforces Specialist · Global rank **433** in Round 782 (Div. 2) · Selected for Amazon ML Summer School · CodeChef DSA certification
 
-Tech: Python, FastAPI, LangChain, Django, Flask, MongoDB, Azure Databricks, Delta Lake, MLflow, Azure
-
-**Advantage Club · Software Developer** · Jul – Sep 2023  
-• HR SaaS automation: Cut award e-mail processing time 60% with Python parsing, CSV imports and React forms.
-Tech: Python, JavaScript, React, HTML, CSS
-
-## Education and tools
-
-**B.E. Computer Engineering**, Thapar Institute of Engineering & Technology · 2019–2023
-
-**ML and data** · Python, SQL, scikit-learn, PyTorch, LightGBM, LangGraph, DuckDB, Azure Databricks  
-**Backend and deployment** · Java, Spring Boot, FastAPI, Kafka, MySQL, Redis, Docker, GitHub Actions
-
-Codeforces Specialist · Global rank **433** in Round 782 (Div. 2) · Amazon ML Summer School selection · CodeChef Data Structures and Algorithms certification · English C1 (IELTS)
+English (C1) · Hindi (native) · German (A1, learning)
