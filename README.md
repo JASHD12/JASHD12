@@ -5,7 +5,7 @@ I’m **Jashdeep Singh**, a software engineer. At Paytm Money, I built APIs for 
 **Open to software development, AI/ML, and data science roles** · Working student or full-time · [Email me](mailto:jashdeep188@gmail.com)
 
 <a href="https://jashd12.github.io/forecast-arena/"><img src="assets/forecast-project.svg" width="322" alt="Explore Forecast Arena. In a 365-day electricity backtest, gradient boosting scored 0.1930 Brier loss against 0.2205 for the last-outcome baseline."></a>
-<a href="https://jashdeep-datapilot.pages.dev/#models"><img src="assets/delivery-project.svg" width="322" alt="Train a model in DataPilot. On 19,294 held-out orders, logistic regression scored 0.686 ROC-AUC against 0.479 for the random forest."></a>
+<a href="https://jash700-datapilot-api.hf.space/"><img src="assets/delivery-project.svg" width="322" alt="Open DataPilot. At a review limit of 40 orders, the shortest delivery promise surfaced six late orders and logistic regression surfaced one."></a>
 
 ## Forecast Arena
 
@@ -19,15 +19,13 @@ On 320 test days, a PyTorch transformer trained from scratch had lower quantile 
 
 ## DataPilot
 
-**Would you act on a late-delivery alert?** I tested delivery models on **96,470 historical Olist orders** using order value, freight cost, item count and the promised delivery window. I excluded 2,048 training orders whose outcomes were still unknown at the cutoff.
+**If you can review only 40 orders, which 40 do you choose?** On a sample of 400 historical Olist orders, sorting by the shortest promised delivery time surfaced **6 of 11 late deliveries**. Logistic regression surfaced **1**. [Change the review limit](https://jash700-datapilot-api.hf.space/) to see how the comparison changes.
 
-On later orders, logistic regression detected **87% of late deliveries**. At that same threshold, only **5 in 100 alerts** were true late deliveries. For a team calling customers, the second number matters as much as the first. [Full benchmark](https://github.com/JASHD12/datapilot/blob/main/docs/BENCHMARKS.md) · [Training code](https://github.com/JASHD12/datapilot/blob/main/src/datapilot/ml.py)
+[![Blue marks show late deliveries among the first 40 orders in each queue. Shortest promise found six and logistic regression found one.](assets/datapilot-queues.svg)](https://jash700-datapilot-api.hf.space/)
 
-[![DataPilot architecture. The public demo trains in a Web Worker on 1,600 orders and tests on 400. The local FastAPI app accepts CSV uploads and trains scikit-learn models in Python.](assets/datapilot-training-paths.svg)](https://github.com/JASHD12/datapilot/blob/main/docs/ARCHITECTURE.md)
+The analyst uses FastAPI and LangGraph to select from six tools. You can inspect the DuckDB query behind a count or the passage behind a citation. On 300 synthetic test questions, a rules-based planner matched **270** expected tool plans, compared with **185** for a LoRA-tuned Qwen model. The live app uses the rules.
 
-[Browser worker source](https://github.com/JASHD12/datapilot/blob/main/frontend/browser-training.js) · [Architecture notes](https://github.com/JASHD12/datapilot/blob/main/docs/ARCHITECTURE.md)
-
-The research workspace lets you inspect the passages behind Llama 3.1 answers. A retrieval study compares keyword matching, multilingual embeddings and a combination of both. [Explore the studies](https://jashdeep-datapilot.pages.dev/#studies) · [Repository](https://github.com/JASHD12/datapilot)
+[Live demo](https://jash700-datapilot-api.hf.space/) · [Evaluation dashboard](https://jash700-datapilot-api.hf.space/#evaluations) · [Planner experiment](https://github.com/JASHD12/datapilot/blob/main/docs/PLANNER_MODEL.md) · [Source code](https://github.com/JASHD12/datapilot)
 
 ## Engineering experience
 
