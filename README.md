@@ -1,4 +1,4 @@
-# Software engineering and applied machine learning
+# Software engineering, applied AI and machine learning
 
 I’m **Jashdeep Singh**, a software engineer. At Paytm Money, I built APIs for **100K+ portfolio syncs a month**.
 
