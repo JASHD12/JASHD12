@@ -31,12 +31,13 @@ I build backend services in **Java and Go** and evaluate ML models in **Python**
 
 ## Industry experience
 
-<a href="ENGINEERING.md#industry-experience"><picture>
+<p align="center">
+  <a href="ENGINEERING.md#industry-experience"><picture>
   <source media="(max-width: 980px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/career-mobile-night.svg">
   <source media="(max-width: 980px)" srcset="assets/portfolio/career-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/career-night.svg">
-  <img src="assets/portfolio/career.svg" width="100%" alt="Read my work history. Paytm Money, Software Engineer, Jan 2025 – Sep 2026. Built APIs for 100,000+ portfolio syncs per month. MAQ Software, Software Engineer 1, Nov 2023 – Nov 2024. Automated reporting to save about 15 hours a week. Advantage Club, intern then Software Developer, Jan – Sep 2023. Cut award email processing time by 60%.">
-</picture></a>
+  <img src="assets/portfolio/career.svg" width="100%" alt="Read my work history. Paytm Money, Software Engineer, Jan 2025 – Sep 2026. Built APIs for 100,000+ portfolio syncs per month. MAQ Software, Software Engineer 1, Nov 2023 – Nov 2024. Automated reporting to save about 15 hours a week. Advantage Club, intern then Software Developer, Jan – Sep 2023. Cut award email processing time by 60%."></picture></a>
+</p>
 
 ## Background
 
