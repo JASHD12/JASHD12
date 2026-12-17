@@ -10,8 +10,8 @@ I build backend services in **Java and Go** and evaluate ML models in **Python**
 
 <p align="center">
   <a href="https://jash700-datapilot-api.hf.space/?tour=1"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/delivery-dark.svg">
-    <img src="assets/delivery-light.svg" width="344" alt="Open the DataPilot tour. Among 400 past orders, reviewing the 40 shortest delivery promises found 6 of 11 late orders. Logistic regression found 1."></picture></a>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/delivery-review-dark.svg">
+    <img src="assets/delivery-review-light.svg" width="344" alt="Open the DataPilot tour. Among 400 past orders, reviewing the 40 shortest delivery promises found 6 of 11 late orders. Logistic regression found 1."></picture></a>
   <a href="https://jashd12.github.io/forecast-arena/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/power-dark.svg">
     <img src="assets/power-light.svg" width="344" alt="Open the Forecast Arena dashboard. On 276 replayed German electricity questions, Brier scores were 0.1663 for boosted trees, 0.2378 for QLoRA-tuned Qwen and 0.2486 for base Qwen. Lower is better."></picture></a>
