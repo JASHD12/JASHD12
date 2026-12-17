@@ -44,7 +44,7 @@ I defined the questions, chose the baselines and reviewed the results. For [Fore
 
 **Paytm Money · Software Engineer** &nbsp; Jan 2025 – Sep 2026
 
-- Built Spring Boot and Go services for **100,000+ monthly portfolio syncs**, backed by PostgreSQL and Redis.
+- Built Java and Spring Boot APIs for **100,000+ monthly portfolio syncs**, with Redis caching.
 - Validated Kafka events for five million accounts, ran services on AWS EKS and handled incidents and rollbacks.
 - Built a text-to-SQL service used by two internal teams.
 
