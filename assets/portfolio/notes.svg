@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="181" height="37" viewBox="0 0 181 37" role="img" aria-labelledby="name description">
+<title id="name">Engineering notes</title>
+<desc id="description"></desc>
+<defs></defs>
+<rect x="0" y="0" width="181" height="37" rx="9" fill="#0c514c" opacity="1"/><g transform="translate(14 10) scale(1)"><path d="M1 0H10L15 5V17H1ZM10 0V5H15M5 8H11M5 12H10" fill="none" stroke="#fff" stroke-width="1.6" opacity="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="41" y="24" font-size="14.4" font-weight="700" font-family="Arial, Helvetica, sans-serif" fill="#fff" letter-spacing="-0.12" text-anchor="start">Engineering notes</text>
+</svg>

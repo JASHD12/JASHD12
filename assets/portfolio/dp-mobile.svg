@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="117" height="37" viewBox="0 0 117 37" role="img" aria-labelledby="name description">
+<title id="name">DataPilot</title>
+<desc id="description"></desc>
+<defs></defs>
+<rect x="0" y="0" width="117" height="37" rx="9" fill="#f3f7f6" opacity="1"/><rect x=".6" y=".6" width="115.8" height="35.8" rx="9" stroke="#cddedc" stroke-width="1.2" fill="none"/><g transform="translate(12 10) scale(1)"><path d="M6 4L1 9L6 14M15 4L20 9L15 14M12 .5L9 17" fill="none" stroke="#ad4b19" stroke-width="2" opacity="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="41" y="24" font-size="14.4" font-weight="700" font-family="Arial, Helvetica, sans-serif" fill="#233b41" letter-spacing="-0.12" text-anchor="start">DataPilot</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-labelledby="name description">
+<title id="name">recognition</title>
+<desc id="description"></desc>
+<defs></defs>
+<rect x="0" y="0" width="32" height="32" rx="9" fill="#fff1e0" opacity="1"/><path d="M10 6H22V12Q22 19 16 19Q10 19 10 12ZM10 8H5Q5 15 11 15M22 8H27Q27 15 21 15M16 20V25M11 26H21" fill="none" stroke="#b95623" stroke-width="2.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
