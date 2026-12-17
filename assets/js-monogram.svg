@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" role="img" aria-labelledby="title">
+  <title id="title">Jashdeep Singh · JS</title>
+  <defs>
+    <linearGradient id="navy" x1="0" x2="0.8" y1="0" y2="1">
+      <stop stop-color="#172F4B"/>
+      <stop offset="1" stop-color="#081527"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0.6" x2="0.4" y1="0" y2="1">
+      <stop stop-color="#82F5DA"/>
+      <stop offset="1" stop-color="#46D9CA"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#navy)"/>
+  <g fill="none">
+    <path d="M106 145H208V283C208 331 186 355 149 355C113 355 91 333 91 292" stroke="#F8FAFC" stroke-width="46"/>
+    <path d="M405 196C402 163 380 143 340 143C300 143 276 163 276 195C276 222 295 235 345 247C393 258 414 273 414 303C414 337 386 357 345 357C302 357 274 335 271 300" stroke="url(#mint)" stroke-width="45"/>
+    <path d="M130 218H185" stroke="#60A5FA" stroke-width="13"/>
+  </g>
+  <circle cx="127" cy="218" r="20" fill="#60A5FA"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345" height="218" viewBox="0 0 345 218" role="img" aria-labelledby="title description">
+  <title id="title">DataPilot · tool selection</title>
+  <desc id="description">Rules matched 270 of 300 synthetic plans. Under a strict JSON prompt, Qwen2.5-0.5B matched 185 with LoRA and 0 without it.</desc>
+  <rect x=".5" y=".5" width="344" height="217" rx="14" fill="#0B172A" stroke="#304869"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M253 42h17q5 0 8-5l6-10q3-5 8-5h26M269 42h47M270 42q5 0 8 5l6 10q3 5 8 5h26" stroke="#6E8FB6" stroke-width="1.6"/>
+    <path d="M253 42h17q5 0 8-5l6-10q3-5 8-5h23" stroke="#60A5FA" stroke-width="2.5"/>
+    <rect x="248" y="36" width="12" height="12" rx="3" fill="#0B172A" stroke="#60A5FA" stroke-width="2.5"/>
+    <circle cx="318" cy="22" r="8" fill="#173256"/><circle cx="318" cy="22" r="4.5" fill="#60A5FA"/>
+    <circle cx="318" cy="42" r="4" stroke="#6E8FB6" stroke-width="1.8"/><circle cx="318" cy="62" r="4" stroke="#6E8FB6" stroke-width="1.8"/>
+  </g>
+  <g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
+    <text x="18" y="25" font-size="10.5" font-weight="700" letter-spacing="1.45" fill="#93C5FD">TOOL SELECTION</text>
+    <text x="17" y="56" font-size="27" letter-spacing="-.75" font-weight="700" fill="#F8FAFC">DataPilot</text>
+    <text x="18" y="81" font-size="13" fill="#BCCFE3">Exact matches on 300 synthetic questions</text>
+    <g font-size="13" fill="#D8E5F4">
+      <text x="18" y="109" font-weight="700">Rules</text>
+      <rect x="120" y="100.5" width="145" height="8" rx="3" fill="#213855"/>
+      <rect x="120" y="100.5" width="130.5" height="8" rx="3" fill="#60A5FA"/>
+      <text x="326" y="109" text-anchor="end" font-weight="700" fill="#93C5FD">270</text>
+      <text x="18" y="134">Qwen + LoRA</text>
+      <rect x="120" y="125.5" width="145" height="8" rx="3" fill="#213855"/>
+      <rect x="120" y="125.5" width="89.42" height="8" rx="3" fill="#6E8FB6"/>
+      <text x="326" y="134" text-anchor="end" font-weight="700" fill="#F8FAFC">185</text>
+      <text x="18" y="159">Base Qwen</text>
+      <rect x="120" y="150.5" width="145" height="8" rx="3" fill="#213855"/>
+      <text x="326" y="159" text-anchor="end" font-weight="700" fill="#F8FAFC">0</text>
+    </g>
+    <path d="M18 175h309" stroke="#304869"/>
+    <text x="18" y="201" font-size="14" font-weight="700" fill="#93C5FD">Try the analyst</text>
+    <path d="M307 196h18m-6-6 6 6-6 6" fill="none" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
