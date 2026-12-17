@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="214" viewBox="0 0 344 214" role="img" aria-labelledby="heading summary">
+  <title id="heading">Forecast Arena</title>
+  <desc id="summary">Brier score on 276 replayed German electricity questions. Boosted trees 0.1663, Qwen after QLoRA 0.2378 and base Qwen 0.2486. Lower is better.</desc>
+  <rect x=".5" y=".5" width="343" height="213" fill="#0b262c" stroke="#22504f" rx="14"/>
+  <rect x="17" y="16" width="36" height="36" rx="10" fill="#174443"/>
+<g fill="none" stroke="#6ce5d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 39l7-9 5 5 9-10M24 44l7-6 5 3 10-8" /><circle cx="45" cy="25" r="2"/></g>
+<text x="64" y="41" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="24" letter-spacing="-0.8" font-weight="700" fill="#f0f6ff">Forecast Arena</text>
+<text x="18" y="77" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="16" letter-spacing="-0.22" font-weight="700" fill="#f0f6ff">German power forecasts</text>
+<text x="18" y="97" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="13" letter-spacing="-0.05" font-weight="400" fill="#c4d2e8">276 replays · lower Brier score is better</text>
+<text x="18" y="118" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="13" letter-spacing="-0.16" font-weight="400" fill="#c4d2e8">Boosted trees</text>
+<rect x="133" y="109.5" width="83.15" height="8" rx="3" fill="#6ce5d2"/>
+<text x="325" y="118" text-anchor="end" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="13.5" letter-spacing="0" font-weight="700" fill="#f0f6ff">0.1663</text>
+<text x="18" y="138" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="13" letter-spacing="-0.16" font-weight="400" fill="#c4d2e8">Qwen + QLoRA</text>
+<rect x="133" y="129.5" width="118.90" height="8" rx="3" fill="#538b90"/>
+<text x="325" y="138" text-anchor="end" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="13.5" letter-spacing="0" font-weight="700" fill="#f0f6ff">0.2378</text>
+<text x="18" y="158" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="13" letter-spacing="-0.16" font-weight="400" fill="#c4d2e8">Base Qwen</text>
+<rect x="133" y="149.5" width="124.30" height="8" rx="3" fill="#538b90"/>
+<text x="325" y="158" text-anchor="end" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="13.5" letter-spacing="0" font-weight="700" fill="#f0f6ff">0.2486</text>
+<path d="M18 173H326" stroke="#22504f"/>
+<text x="18" y="198" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="14" letter-spacing="-0.08" font-weight="700" fill="#6ce5d2">Explore live forecasts</text>
+<path d="M311 199l11-11m-10 0h10v10" stroke="#6ce5d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

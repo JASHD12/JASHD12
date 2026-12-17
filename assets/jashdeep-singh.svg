@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="156" viewBox="0 0 820 156" role="img" aria-labelledby="heading summary">
+  <title id="heading">Jashdeep Singh · Software Engineer</title>
+  <desc id="summary">Backend systems and applied AI. Decorative lines converge, then branch into a fan of forecasts.</desc>
+
+  <defs>
+    <linearGradient id="ocean" x2="1" y2=".25">
+      <stop stop-color="#0B1830"/><stop offset=".58" stop-color="#102849"/><stop offset="1" stop-color="#103452"/>
+    </linearGradient>
+    <linearGradient id="silk">
+      <stop stop-color="#658fff" stop-opacity="0"/><stop offset=".25" stop-color="#629AFF"/><stop offset=".55" stop-color="#5EEBD8"/><stop offset="1" stop-color="#62E9D4"/>
+    </linearGradient>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".9" fill="#6995be" opacity=".38"/></pattern>
+    <clipPath id="frame"><rect width="820" height="156" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="820" height="156" fill="url(#ocean)"/>
+    <path d="M462 0H820V156H462Z" fill="url(#grid)"/>
+    <g fill="none" stroke="url(#silk)">
+      <path d="M420 20 C490 -40 485 48 552 98 S632 51 668 77 C712 67 714 -65 765 -71 S816 -32 864 -77" opacity="0.41" stroke-width="0.95"/>
+      <path d="M420 27 C490 -29 485 45 552 95 S632 56 668 77 C712 65 714 -57 765 -61 S816 -22 864 -67" opacity="0.47" stroke-width="0.95"/>
+      <path d="M420 34 C490 -18 485 42 552 92 S632 61 668 77 C712 63 714 -49 765 -51 S816 -12 864 -57" opacity="0.53" stroke-width="0.95"/>
+      <path d="M420 41 C490 -7 485 39 552 89 S632 66 668 77 C712 61 714 -41 765 -41 S816 -2 864 -47" opacity="0.59" stroke-width="0.95"/>
+      <path d="M420 48 C490 4 485 36 552 86 S632 71 668 77 C712 59 714 -33 765 -31 S816 8 864 -37" opacity="0.65" stroke-width="0.95"/>
+      <path d="M420 55 C490 15 485 33 552 83 S632 76 668 77 C712 57 714 -25 765 -21 S816 18 864 -27" opacity="0.71" stroke-width="0.95"/>
+      <path d="M420 62 C490 26 485 30 552 80 S632 81 668 77 C712 55 714 -17 765 -11 S816 28 864 -17" opacity="0.76" stroke-width="0.95"/>
+      <path d="M420 69 C490 37 485 27 552 77 S632 86 668 77 C712 53 714 -9 765 -1 S816 38 864 -7" opacity="0.82" stroke-width="0.95"/>
+      <path d="M420 76 C490 48 485 24 552 74 S632 91 668 77 C712 51 714 -1 765 9 S816 48 864 3" opacity="0.88" stroke-width="0.95"/>
+      <path d="M420 83 C490 59 485 21 552 71 S632 96 668 77 C712 49 714 7 765 19 S816 58 864 13" opacity="0.94" stroke-width="0.95"/>
+      <path d="M420 90 C490 70 485 18 552 68 S632 101 668 77 C712 47 714 15 765 29 S816 68 864 23" opacity="1.00" stroke-width="2.4"/>
+      <path d="M420 97 C490 81 485 15 552 65 S632 106 668 77 C712 45 714 23 765 39 S816 78 864 33" opacity="0.94" stroke-width="0.95"/>
+      <path d="M420 104 C490 92 485 12 552 62 S632 111 668 77 C712 43 714 31 765 49 S816 88 864 43" opacity="0.88" stroke-width="0.95"/>
+      <path d="M420 111 C490 103 485 9 552 59 S632 116 668 77 C712 41 714 39 765 59 S816 98 864 53" opacity="0.82" stroke-width="0.95"/>
+      <path d="M420 118 C490 114 485 6 552 56 S632 121 668 77 C712 39 714 47 765 69 S816 108 864 63" opacity="0.76" stroke-width="0.95"/>
+      <path d="M420 125 C490 125 485 3 552 53 S632 126 668 77 C712 37 714 55 765 79 S816 118 864 73" opacity="0.71" stroke-width="0.95"/>
+      <path d="M420 132 C490 136 485 0 552 50 S632 131 668 77 C712 35 714 63 765 89 S816 128 864 83" opacity="0.65" stroke-width="0.95"/>
+      <path d="M420 139 C490 147 485 -3 552 47 S632 136 668 77 C712 33 714 71 765 99 S816 138 864 93" opacity="0.59" stroke-width="0.95"/>
+      <path d="M420 146 C490 158 485 -6 552 44 S632 141 668 77 C712 31 714 79 765 109 S816 148 864 103" opacity="0.53" stroke-width="0.95"/>
+      <path d="M420 153 C490 169 485 -9 552 41 S632 146 668 77 C712 29 714 87 765 119 S816 158 864 113" opacity="0.47" stroke-width="0.95"/>
+      <path d="M420 160 C490 180 485 -12 552 38 S632 151 668 77 C712 27 714 95 765 129 S816 168 864 123" opacity="0.41" stroke-width="0.95"/>
+
+    </g>
+    <path d="M668 0V156" stroke="#77f0e2" stroke-width="1" stroke-dasharray="3 5" opacity=".48"/>
+    <circle cx="668" cy="77" r="13" fill="#72EFE1" opacity=".19"/>
+    <circle cx="668" cy="77" r="6" fill="#0F2642" stroke="#9DFFEB" stroke-width="3"/>
+    <path d="M32 36H55" stroke="#66e5d4" stroke-width="3" stroke-linecap="round"/>
+<text x="68" y="41" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="14" letter-spacing="2.1" font-weight="700" fill="#88f2df">SOFTWARE ENGINEER</text>
+<text x="30" y="91" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="48" letter-spacing="-1.7" font-weight="700" fill="#ffffff">Jashdeep Singh</text>
+<text x="32" y="127" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="23" letter-spacing="-0.35" font-weight="400" fill="#d9e7ff">Backend systems &amp; applied AI</text>
+</g>
+</svg>

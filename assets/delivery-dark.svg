@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="214" viewBox="0 0 344 214" role="img" aria-labelledby="heading summary">
+  <title id="heading">DataPilot</title>
+  <desc id="summary">Historical Olist demo. Reviewing 40 of 400 orders by shortest delivery promise found six of the eleven late orders. Logistic regression found one.</desc>
+  <rect x=".5" y=".5" width="343" height="213" fill="#101F37" stroke="#274571" rx="14"/>
+  <rect x="17" y="16" width="36" height="36" rx="10" fill="#253f65"/>
+<g fill="none" stroke="#81b6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M25 29l10-5 10 5v11l-10 5-10-5ZM25 29l10 5 10-5M35 34v11M30 26.5l10 5v4"/></g>
+<text x="64" y="41" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="24" letter-spacing="-0.8" font-weight="700" fill="#f0f6ff">DataPilot</text>
+<text x="18" y="77" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="16" letter-spacing="-0.22" font-weight="700" fill="#f0f6ff">Late orders found in 40 reviews</text>
+<text x="18" y="97" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="13" letter-spacing="-0.05" font-weight="400" fill="#c4d2e8">400 historical orders · 11 arrived late</text>
+<text x="18" y="124" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="13" letter-spacing="-0.1" font-weight="400" fill="#c4d2e8">Shortest promise</text>
+<circle cx="147" cy="119.5" r="4.3" fill="#81b6ff"/><circle cx="159" cy="119.5" r="4.3" fill="#81b6ff"/><circle cx="171" cy="119.5" r="4.3" fill="#81b6ff"/><circle cx="183" cy="119.5" r="4.3" fill="#81b6ff"/><circle cx="195" cy="119.5" r="4.3" fill="#81b6ff"/><circle cx="207" cy="119.5" r="4.3" fill="#81b6ff"/><circle cx="219" cy="119.5" r="4.3" fill="#314a69"/><circle cx="231" cy="119.5" r="4.3" fill="#314a69"/><circle cx="243" cy="119.5" r="4.3" fill="#314a69"/><circle cx="255" cy="119.5" r="4.3" fill="#314a69"/><circle cx="267" cy="119.5" r="4.3" fill="#314a69"/>
+<text x="325" y="124" text-anchor="end" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="14" letter-spacing="0" font-weight="700" fill="#f0f6ff">6 / 11</text>
+<text x="18" y="151" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="13" letter-spacing="-0.1" font-weight="400" fill="#c4d2e8">Logistic regression</text>
+<circle cx="147" cy="146.5" r="4.3" fill="#81b6ff"/><circle cx="159" cy="146.5" r="4.3" fill="#314a69"/><circle cx="171" cy="146.5" r="4.3" fill="#314a69"/><circle cx="183" cy="146.5" r="4.3" fill="#314a69"/><circle cx="195" cy="146.5" r="4.3" fill="#314a69"/><circle cx="207" cy="146.5" r="4.3" fill="#314a69"/><circle cx="219" cy="146.5" r="4.3" fill="#314a69"/><circle cx="231" cy="146.5" r="4.3" fill="#314a69"/><circle cx="243" cy="146.5" r="4.3" fill="#314a69"/><circle cx="255" cy="146.5" r="4.3" fill="#314a69"/><circle cx="267" cy="146.5" r="4.3" fill="#314a69"/>
+<text x="325" y="151" text-anchor="end" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="14" letter-spacing="0" font-weight="700" fill="#f0f6ff">1 / 11</text>
+<path d="M18 173H326" stroke="#274571"/>
+<text x="18" y="198" text-anchor="start" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="14" letter-spacing="-0.08" font-weight="700" fill="#81b6ff">Try the delivery analyst</text>
+<path d="M311 199l11-11m-10 0h10v10" stroke="#81b6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
