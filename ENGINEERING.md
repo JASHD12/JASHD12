@@ -6,7 +6,7 @@ A successful tool call can hide a duplicate payment. A more accurate forecast ca
 
 ## OnceCall
 
-**Can an AI agent safely retry a payment after a timeout?** In the [interactive demo](https://jashd12.github.io/oncecall/), a simulated bank processes the payment but loses the reply. The agent tries again and reports success. The bank records **two payments**.
+**Can an AI agent safely retry a payment after a timeout?** In the [interactive demo](https://jashd12.github.io/oncecall/), a simulated bank processes the payment but loses the reply. The agent tries again and reports success. The [recorded trace](https://jashd12.github.io/oncecall/trace/?id=rec-pay_invoice-lost_response-keys-none) shows **two payments**.
 
 When the bank supports idempotency keys, the proxy reuses the same key on retry. The bank recognises the request and records **one payment**. If the bank has neither keys nor a way to look up a payment, the proxy holds the request for human review.
 
@@ -16,7 +16,11 @@ When the bank supports idempotency keys, the proxy reuses the same key on retry.
 | [Model evaluation](https://github.com/JASHD12/oncecall/blob/main/docs/REPLICATION.md) | **1 repeat in 768** benchmark episodes. In 380 of 381 ambiguous cases where the server ignored keys, the model checked the result and avoided resending. The run gives little evidence about how much the proxy helps. |
 | [Retry matching experiment](https://github.com/JASHD12/oncecall/blob/main/docs/REPHRASE.md) | All 255 observed retries used identical arguments. Matching by word overlap would have held 24 of 501 distinct test pairs. The feature stayed out. |
 
-[Inspect the recorded payment](https://jashd12.github.io/oncecall/trace/?id=rec-pay_invoice-lost_response-keys-none) · [Proxy tests](https://github.com/JASHD12/oncecall/blob/main/tests/test_proxy.py) · [Source code](https://github.com/JASHD12/oncecall)
+### How can a duplicate still count as a success?
+
+[Open the one episode that passed with a repeat](https://jashd12.github.io/oncecall/explore/?repeated=yes&success=yes). The simulated service sent an email, then returned an error. The agent sent the email again. That satisfied the task’s goal of sending the message. A separate count of sends revealed the duplicate.
+
+[My contribution and engineering decisions](https://jashd12.github.io/oncecall/review/#contribution) · [Proxy tests](https://github.com/JASHD12/oncecall/blob/main/tests/test_proxy.py) · [Source code](https://github.com/JASHD12/oncecall)
 
 ## DataPilot
 
@@ -75,7 +79,9 @@ In a separate [battery study](https://github.com/JASHD12/forecast-arena/blob/mai
 
 ## My role
 
-For [OnceCall](https://github.com/JASHD12/oncecall), I set and reviewed the written plan and task list. Coding agents wrote the implementation, tests and documentation. For [Forecast Arena](https://github.com/JASHD12/forecast-arena/blob/main/docs/HOW_THIS_WAS_BUILT.md), I wrote the specification and evaluation rules. Coding agents wrote the implementation, tests, workflows and documentation. For DataPilot, I chose the baselines and reviewed the results. AI tools assisted with its code, evaluation examples, tests and documentation.
+I set and reviewed the plan and task list for OnceCall. For [Forecast Arena](https://github.com/JASHD12/forecast-arena/blob/main/docs/HOW_THIS_WAS_BUILT.md), I wrote the specification and evaluation rules. Coding agents wrote the code, tests and documentation for both projects and the workflows for Forecast Arena.
+
+For DataPilot, I chose the baselines and reviewed the results. AI tools assisted with the code, evaluation examples, tests and documentation.
 
 ## Industry experience
 
