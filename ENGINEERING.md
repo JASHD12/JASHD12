@@ -1,8 +1,22 @@
 # Engineering notes
 
-[← Jashdeep Singh](https://github.com/JASHD12) &nbsp; · &nbsp; [DataPilot](#datapilot) &nbsp; · &nbsp; [Forecast Arena](#forecast-arena) &nbsp; · &nbsp; [Experience](#industry-experience)
+[← Jashdeep Singh](https://github.com/JASHD12) &nbsp; · &nbsp; [OnceCall](#oncecall) &nbsp; · &nbsp; [DataPilot](#datapilot) &nbsp; · &nbsp; [Forecast Arena](#forecast-arena) &nbsp; · &nbsp; [Experience](#industry-experience)
 
-I use these projects to test two decisions. Which orders deserve a closer look when a team has limited time? When does a lower forecast error translate into savings?
+A successful tool call can hide a duplicate payment. A more accurate forecast can leave savings unchanged. These projects compare what the model reports with what actually happens.
+
+## OnceCall
+
+**Can an AI agent safely retry a payment after a timeout?** In the [interactive demo](https://jashd12.github.io/oncecall/), a simulated bank processes the payment but loses the reply. The agent tries again and reports success. The bank records **two payments**.
+
+When the bank supports idempotency keys, the proxy reuses the same key on retry. The bank recognises the request and records **one payment**. If the bank has neither keys nor a way to look up a payment, the proxy holds the request for human review.
+
+| Evidence | What it shows |
+|---|---|
+| [MCP server audit](https://github.com/JASHD12/oncecall/blob/main/docs/AUDIT.md) | Retrying after a lost response repeated the action in **15 of 50** write-tool cases across 13 servers. This is a fault-injection test. |
+| [Model evaluation](https://github.com/JASHD12/oncecall/blob/main/docs/REPLICATION.md) | **1 repeat in 768** benchmark episodes. In 380 of 381 ambiguous cases where the server ignored keys, the model checked the result and avoided resending. The run gives little evidence about how much the proxy helps. |
+| [Retry matching experiment](https://github.com/JASHD12/oncecall/blob/main/docs/REPHRASE.md) | All 255 observed retries used identical arguments. Matching by word overlap would have held 24 of 501 distinct test pairs. The feature stayed out. |
+
+[Inspect the recorded payment](https://jashd12.github.io/oncecall/trace/?id=rec-pay_invoice-lost_response-keys-none) · [Proxy tests](https://github.com/JASHD12/oncecall/blob/main/tests/test_proxy.py) · [Source code](https://github.com/JASHD12/oncecall)
 
 ## DataPilot
 
@@ -61,7 +75,7 @@ In a separate [battery study](https://github.com/JASHD12/forecast-arena/blob/mai
 
 ## My role
 
-I defined the questions, chose the baselines and reviewed the results. For [Forecast Arena](https://github.com/JASHD12/forecast-arena/blob/main/docs/HOW_THIS_WAS_BUILT.md), I wrote the specification and evaluation rules. Coding agents wrote the implementation, tests, workflows and documentation. AI tools also assisted with DataPilot’s code, evaluation examples, tests and documentation.
+For [OnceCall](https://github.com/JASHD12/oncecall), I set and reviewed the written plan and task list. Coding agents wrote the implementation, tests and documentation. For [Forecast Arena](https://github.com/JASHD12/forecast-arena/blob/main/docs/HOW_THIS_WAS_BUILT.md), I wrote the specification and evaluation rules. Coding agents wrote the implementation, tests, workflows and documentation. For DataPilot, I chose the baselines and reviewed the results. AI tools assisted with its code, evaluation examples, tests and documentation.
 
 ## Industry experience
 

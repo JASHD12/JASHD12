@@ -3,9 +3,10 @@
   <img width="100%" src="assets/portfolio/summit.svg" alt="Jashdeep Singh · Software Engineer · Backend systems and applied AI">
 </picture>
 
-I build backend services in **Java and Go** and evaluate ML models in **Python**. At Paytm Money, I made APIs safe to retry for **50,000+ mutual fund orders a month**.
+At Paytm Money, I made APIs safe to retry for **50,000+ mutual fund orders a month**. Now I’m testing what happens when an AI agent retries a payment after a timeout.
 
-**3+ years of experience** · Open to full-time software engineering, AI, ML and data science roles in **India and Germany**.
+**3+ years in software engineering** · Java, Go and Python<br>
+Open to full-time backend, AI, machine learning and data science roles in **India and Germany**.
 
 <p>
   <a href="mailto:jashdeep188@gmail.com"><img src="assets/portfolio/contact.svg" alt="Email Jashdeep"></a> &nbsp;
@@ -13,6 +14,14 @@ I build backend services in **Java and Go** and evaluate ML models in **Python**
 </p>
 
 ## Live projects
+
+<p align="center">
+  <a href="https://jashd12.github.io/oncecall/"><picture>
+    <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/oncecall-mobile-night.svg">
+    <source media="(max-width: 760px)" srcset="assets/portfolio/oncecall-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/oncecall-night.svg">
+    <img src="assets/portfolio/oncecall.svg" alt="Replay OnceCall’s simulated payment. After a lost reply, the direct retry pays twice. The proxy uses the bank’s idempotency key to keep it to one payment. Python and MCP."></picture></a>
+</p>
 
 <p align="center">
   <a href="https://jash700-datapilot-api.hf.space/?tour=1"><picture>
@@ -24,6 +33,7 @@ I build backend services in **Java and Go** and evaluate ML models in **Python**
 </p>
 
 <p align="center">
+  <a href="https://github.com/JASHD12/oncecall"><picture><source media="(max-width: 470px)" srcset="assets/portfolio/oc-mobile.svg"><img src="assets/portfolio/oc.svg" alt="OnceCall source code"></picture></a> &nbsp;
   <a href="https://github.com/JASHD12/datapilot"><picture><source media="(max-width: 470px)" srcset="assets/portfolio/dp-mobile.svg"><img src="assets/portfolio/dp.svg" alt="DataPilot source code"></picture></a> &nbsp;
   <a href="https://github.com/JASHD12/forecast-arena"><picture><source media="(max-width: 470px)" srcset="assets/portfolio/fa-mobile.svg"><img src="assets/portfolio/fa.svg" alt="Forecast Arena source code"></picture></a> &nbsp;
   <a href="ENGINEERING.md"><img src="assets/portfolio/notes.svg" alt="Read the experiments and my contributions"></a>
