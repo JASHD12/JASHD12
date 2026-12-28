@@ -1,26 +1,38 @@
 # Engineering notes
 
-[← Jashdeep Singh](https://github.com/JASHD12) &nbsp; · &nbsp; [OnceCall](#oncecall) &nbsp; · &nbsp; [DataPilot](#datapilot) &nbsp; · &nbsp; [Forecast Arena](#forecast-arena) &nbsp; · &nbsp; [Experience](#industry-experience)
+[← Jashdeep Singh](https://github.com/JASHD12) · [Song Next Door](#song-next-door) · [DataPilot](#datapilot) · [Forecast Arena](#forecast-arena) · [OnceCall](#oncecall) · [My role](#my-role) · [Experience](#industry-experience)
 
-A successful tool call can hide a duplicate payment. A more accurate forecast can leave savings unchanged. These projects compare what the model reports with what actually happens.
+A recommendation can predict the next play and still miss someone’s taste. A successful retry can pay the same invoice twice. In each project, I compare a system with a simpler alternative and check what the result means for the person using it.
 
-## OnceCall
+## Song Next Door
 
-**Can an AI agent safely retry a payment after a timeout?** In the [interactive demo](https://jashd12.github.io/oncecall/), a simulated bank processes the payment but loses the reply. The agent tries again and reports success. The [recorded trace](https://jashd12.github.io/oncecall/trace/?id=rec-pay_invoice-lost_response-keys-none) shows **two payments**.
+**Can listening patterns predict the next song better than sticking with the same singer?** [Pick a song](https://listen.song-nextdoor.workers.dev/) to see five suggestions. Tap a reason to see what connected two songs.
 
-When the bank supports idempotency keys, the proxy reuses the same key on retry. The bank recognises the request and records **one payment**. If the bank has neither keys nor a way to look up a payment, the proxy holds the request for human review.
+### How often was the next song in the top five?
 
-| Evidence | What it shows |
+| Method | Hit rate in the offline test |
+|---|---:|
+| Song Next Door | **12.8%** |
+| Popular songs by the same singer | 5.0% |
+| Popular songs in the same language | 1.8% |
+
+The [held-out test](https://github.com/JASHD12/song-next-door/blob/47805837bc443c03646570ad523ead69ca5438f2/docs/RESULTS.md#L5-L27) covered **262 listeners** whose plays were excluded from training. Of 13,986 predictions, **6,535** qualified for this comparison because both songs were in the 12,000-song Indian catalogue. Each listener counted equally.
+
+The lead over the same-singer baseline was **7.8 percentage points** (95% interval, 5.7 to 10.1). The test measured next plays. Listener satisfaction and performance on the expanded catalogue remain open questions.
+
+### Why did this song come up?
+
+Python counts how many different listeners played two songs within five tracks of each other in one visit. A shared film, singer or language helps when plays are scarce. TypeScript ranks candidates in the browser using the last five picks or likes, giving recent choices more weight.
+
+A label like “often played together” requires evidence from at least three listeners. One of the five suggestions comes from a random draw of popular songs in the same language and carries its own label.
+
+| Implementation | What to check |
 |---|---|
-| [MCP server audit](https://github.com/JASHD12/oncecall/blob/main/docs/AUDIT.md) | Retrying after a lost response repeated the action in **15 of 50** write-tool cases across 13 servers. This is a fault-injection test. |
-| [Model evaluation](https://github.com/JASHD12/oncecall/blob/main/docs/REPLICATION.md) | **1 repeat in 768** benchmark episodes. In 380 of 381 ambiguous cases where the server ignored keys, the model checked the result and avoided resending. The run gives little evidence about how much the proxy helps. |
-| [Retry matching experiment](https://github.com/JASHD12/oncecall/blob/main/docs/REPHRASE.md) | All 255 observed retries used identical arguments. Matching by word overlap would have held 24 of 501 distinct test pairs. The feature stayed out. |
+| [Song pairs](https://github.com/JASHD12/song-next-door/blob/47805837bc443c03646570ad523ead69ca5438f2/engine/nextsong/score.py#L33-L68) | How the distance between plays changes the weight of a pair. |
+| [Browser ranking](https://github.com/JASHD12/song-next-door/blob/47805837bc443c03646570ad523ead69ca5438f2/site/src/rank.ts#L146-L185) | How the strongest contribution to a score determines the reason shown. |
+| [Parity tests](https://github.com/JASHD12/song-next-door/blob/47805837bc443c03646570ad523ead69ca5438f2/site/test/check.spec.ts#L39-L64) | How the browser’s picks and reasons are checked against Python on 1,110 fixed examples. |
 
-### How can a duplicate still count as a success?
-
-[Open the one episode that passed with a repeat](https://jashd12.github.io/oncecall/explore/?repeated=yes&success=yes). The simulated service sent an email, then returned an error. The agent sent the email again. That satisfied the task’s goal of sending the message. A separate count of sends revealed the duplicate.
-
-[My contribution and engineering decisions](https://jashd12.github.io/oncecall/review/#contribution) · [Proxy tests](https://github.com/JASHD12/oncecall/blob/main/tests/test_proxy.py) · [Source code](https://github.com/JASHD12/oncecall)
+[Source code](https://github.com/JASHD12/song-next-door) · [Full experiment report](https://github.com/JASHD12/song-next-door/blob/main/docs/RESULTS.md)
 
 ## DataPilot
 
@@ -77,7 +89,27 @@ In a separate [battery study](https://github.com/JASHD12/forecast-arena/blob/mai
 | [Record verification](https://github.com/JASHD12/forecast-arena/blob/33bc480173311ae7dad398bce87d8b6b0bf3f1c6/src/arena/ledger/verify.py#L78-L135) | How it checks submission deadlines and the chain of daily records. |
 | [Integrity tests](https://github.com/JASHD12/forecast-arena/blob/33bc480173311ae7dad398bce87d8b6b0bf3f1c6/tests/unit/test_properties.py#L67-L97) | What happens when a sealed record changes or a forecast arrives late. |
 
+## OnceCall
+
+**Can an AI agent safely retry a payment after a timeout?** In the [interactive demo](https://jashd12.github.io/oncecall/), a simulated bank processes the payment but loses the reply. The agent tries again and reports success. The [recorded trace](https://jashd12.github.io/oncecall/trace/?id=rec-pay_invoice-lost_response-keys-none) shows **two payments**.
+
+When the bank supports idempotency keys, the proxy reuses the same key on retry. The bank recognises the request and records **one payment**. If the bank has neither keys nor a way to look up a payment, the proxy holds the request for human review.
+
+| Evidence | What it shows |
+|---|---|
+| [MCP server audit](https://github.com/JASHD12/oncecall/blob/main/docs/AUDIT.md) | Retrying after a lost response repeated the action in **15 of 50** write-tool cases across 13 servers. This is a fault-injection test. |
+| [Model evaluation](https://github.com/JASHD12/oncecall/blob/main/docs/REPLICATION.md) | **1 repeat in 768** benchmark episodes. In 380 of 381 ambiguous cases where the server ignored keys, the model checked the result and avoided resending. The run gives little evidence about how much the proxy helps. |
+| [Retry matching experiment](https://github.com/JASHD12/oncecall/blob/main/docs/REPHRASE.md) | All 255 observed retries used identical arguments. Matching by word overlap would have held 24 of 501 distinct test pairs. The feature stayed out. |
+
+### How can a duplicate still count as a success?
+
+[Open the one episode that passed with a repeat](https://jashd12.github.io/oncecall/explore/?repeated=yes&success=yes). The simulated service sent an email, then returned an error. The agent sent the email again. That satisfied the task’s goal of sending the message. A separate count of sends revealed the duplicate.
+
+[My contribution and engineering decisions](https://jashd12.github.io/oncecall/review/#contribution) · [Proxy tests](https://github.com/JASHD12/oncecall/blob/main/tests/test_proxy.py) · [Source code](https://github.com/JASHD12/oncecall)
+
 ## My role
+
+For Song Next Door, I set the goal and the recommendation rules, then tried each version. An AI coding agent wrote the code.
 
 I set and reviewed the plan and task list for OnceCall. For [Forecast Arena](https://github.com/JASHD12/forecast-arena/blob/main/docs/HOW_THIS_WAS_BUILT.md), I wrote the specification and evaluation rules. Coding agents wrote the code, tests and documentation for both projects and the workflows for Forecast Arena.
 

@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="442" viewBox="0 0 400 442" role="img" aria-labelledby="name description">
+  <title id="name">Song Next Door</title>
+  <desc id="description">Choose a song to get five recommendations with reasons. In an offline test on 12,000 Indian songs, the next track appeared in the top five 12.8% of the time, versus 5.0% for popular songs by the same singer.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="400" height="442" rx="17"/></clipPath>
+    <clipPath id="art"><rect width="400" height="140"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#49396b"/><stop offset="1" stop-color="#f58894"/></linearGradient>
+    <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#ffb178"/><stop offset="1" stop-color="#d76758"/></linearGradient>
+    <linearGradient id="vinyl" x2=".95" y2=".26"><stop stop-color="#211831"/><stop offset=".50" stop-color="#463152"/><stop offset="1" stop-color="#161931"/></linearGradient>
+    <linearGradient id="shine" x2="1" y2="1"><stop stop-color="#efbdd8" stop-opacity=".46"/><stop offset=".5" stop-color="#cdc8fe" stop-opacity="0"/><stop offset="1" stop-color="#b09ad7" stop-opacity=".36"/></linearGradient>
+    <g id="speaker">
+      <rect x="3" y="3" width="43" height="67" rx="4" fill="#572742"/>
+      <rect width="42" height="69" rx="4" fill="url(#wood)"/>
+      <path d="M4 1.5H37" stroke="#ffd99b" stroke-linecap="round" stroke-width="2"/>
+      <rect x="4" y="5" width="34" height="60" rx="2" fill="#42233e"/>
+      <circle cx="21" cy="17" r="8" fill="#171930"/><circle cx="21" cy="17" r="5" fill="#e7836b"/><circle cx="21" cy="17" r="2.5" fill="#ffd28c"/>
+      <circle cx="21" cy="44" r="15" fill="#171930"/><circle cx="21" cy="44" r="11.5" fill="#543453" stroke="#9e6074"/>
+      <circle cx="21" cy="44" r="7" fill="#231c37"/><circle cx="21" cy="44" r="5" fill="url(#wood)"/>
+      <path d="M9 42Q11 33 20 32" stroke="#ef9a91" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    </g>
+    <path id="spark" d="M0 -5Q.5 -.5 4 0Q.5 .5 0 5Q-.5 .5 -4 0Q-.5 -.5 0 -5Z" fill="#fff5ce"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="400" height="442" fill="#12222c"/>
+    <g clip-path="url(#art)">
+    <rect width="400" height="122" fill="url(#sky)"/>
+    <circle cx="200" cy="92" r="99" fill="#fff2ca" opacity=".21"/>
+    <circle cx="200" cy="92" r="85" fill="#fff2ca" opacity=".37"/>
+    <circle cx="200" cy="92" r="74" fill="#fff2ca"/>
+    <path fill="#fff3db" opacity=".72" d="M6 38Q9 33 18 34C22 23 33 24 39 29C50 12 70 17 74 31Q85 28 91 38Z M308 31Q313 24 324 26C326 14 342 10 349 18C356 16 363 21 364 26Q383 22 387 31Z M96 19Q99 15 105 16Q113 5 124 16L132 19Z"/>
+    <path d="M0 49H50M265 22H300M80 44H126M367 43H400M5 45H32" fill="none" stroke="#ffe0bf" stroke-linecap="round" opacity=".65"/>
+    <use href="#spark" transform="translate(17 13) scale(0.75)"/>
+    <use href="#spark" transform="translate(91 29) scale(1.1)"/>
+    <use href="#spark" transform="translate(162 11) scale(0.7)"/>
+    <use href="#spark" transform="translate(235 9) scale(0.65)"/>
+    <use href="#spark" transform="translate(281 15) scale(0.8)"/>
+    <use href="#spark" transform="translate(308 45) scale(1.2)"/>
+    <use href="#spark" transform="translate(377 11) scale(0.65)"/>
+    <use href="#spark" transform="translate(60 50) scale(0.55)"/>
+    <use href="#spark" transform="translate(340 54) scale(0.5)"/>
+    <g fill="#b56387">
+    <path d="M0 112V70h3v-4h10v4h7v42Z"/>
+    <path stroke="#b56387" stroke-width="1.6" d="M5 70v-13"/>
+    <path d="M19 112V65h3v-4h10v4h7v47Z"/>
+    <path d="M38 112V75h3v-4h10v4h7v37Z"/>
+    <path d="M57 112V83h3v-4h10v4h7v29Z"/>
+    <path d="M76 112V91h3v-4h10v4h7v21Z"/>
+    <path stroke="#b56387" stroke-width="1.6" d="M81 91v-13"/>
+    <path d="M95 112V82h3v-4h10v4h7v30Z"/>
+    <path d="M114 112V75h3v-4h10v4h7v37Z"/>
+    <path d="M266 112V86h3v-4h10v4h7v26Z"/>
+    <path d="M285 112V66h3v-4h10v4h7v46Z"/>
+    <path d="M304 112V88h3v-4h10v4h7v24Z"/>
+    <path stroke="#b56387" stroke-width="1.6" d="M309 88v-13"/>
+    <path d="M323 112V78h3v-4h10v4h7v34Z"/>
+    <path d="M342 112V71h3v-4h10v4h7v41Z"/>
+    <path d="M361 112V86h3v-4h10v4h7v26Z"/>
+    <path d="M380 112V72h3v-4h10v4h7v40Z"/>
+    <path stroke="#b56387" stroke-width="1.6" d="M385 72v-13"/>
+    <path d="M399 112V79h3v-4h10v4h7v33Z"/>
+    </g>
+    <g fill="#774966">
+    <path d="M-7 112V96h3v-4h10v4h7v16Z"/>
+    <path stroke="#774966" stroke-width="1.6" d="M-2 96v-13"/>
+    <path d="M-3 101h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M12 112V87h3v-4h10v4h7v25Z"/>
+    <path d="M16 92h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M31 112V94h3v-4h10v4h7v18Z"/>
+    <path d="M35 99h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M50 112V89h3v-4h10v4h7v23Z"/>
+    <path d="M54 94h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M69 112V98h3v-4h10v4h7v14Z"/>
+    <path stroke="#774966" stroke-width="1.6" d="M74 98v-13"/>
+    <path d="M73 103h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M88 112V101h3v-4h10v4h7v11Z"/>
+    <path d="M92 106h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M107 112V98h3v-4h10v4h7v14Z"/>
+    <path d="M111 103h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M259 112V91h3v-4h10v4h7v21Z"/>
+    <path d="M263 96h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M278 112V83h3v-4h10v4h7v29Z"/>
+    <path d="M282 88h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M297 112V92h3v-4h10v4h7v20Z"/>
+    <path stroke="#774966" stroke-width="1.6" d="M302 92v-13"/>
+    <path d="M301 97h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M316 112V80h3v-4h10v4h7v32Z"/>
+    <path d="M320 85h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M335 112V84h3v-4h10v4h7v28Z"/>
+    <path d="M339 89h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M354 112V91h3v-4h10v4h7v21Z"/>
+    <path d="M358 96h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M373 112V82h3v-4h10v4h7v30Z"/>
+    <path stroke="#774966" stroke-width="1.6" d="M378 82v-13"/>
+    <path d="M377 87h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    <path d="M392 112V92h3v-4h10v4h7v20Z"/>
+    <path d="M396 97h12m-12 6h12" stroke="#ffb784" stroke-width="3" stroke-dasharray="3 3"/>
+    </g>
+    <path fill="#462f55" d="M0 109H400V141H0Z"/>
+    <path fill="#482640" d="M0 125H400V140H0Z"/>
+    <path stroke="#f08c83" opacity=".8" d="M0 110H400M16 116H67M336 117H375M30 122H99M303 122H360M45 134H118M290 134H364"/>
+    <ellipse cx="200" cy="129" rx="131" ry="5" fill="#281f37" opacity=".6"/>
+    <g transform="translate(0 0)"><use href="#speaker" x="85" y="53"/><g stroke="#ffefba" stroke-width="3" stroke-linecap="round">
+    <path d="M8.0 67v4"/>
+    <path d="M13.25 65v8"/>
+    <path d="M18.5 61v16"/>
+    <path d="M23.75 65v8"/>
+    <path d="M29.0 67v4"/>
+    <path d="M34.25 63v12"/>
+    <path d="M39.5 57v24"/>
+    <path d="M44.75 52v34"/>
+    <path d="M50.0 58v22"/>
+    <path d="M55.25 65v8"/>
+    <path d="M60.5 60v18"/>
+    <path d="M65.75 64v10"/>
+    <path d="M71.0 67v4"/>
+    <path d="M76.25 65v8"/>
+    </g></g>
+    <g transform="translate(400 0) scale(-1 1)"><use href="#speaker" x="85" y="53"/><g stroke="#ffefba" stroke-width="3" stroke-linecap="round">
+    <path d="M8.0 67v4"/>
+    <path d="M13.25 65v8"/>
+    <path d="M18.5 61v16"/>
+    <path d="M23.75 65v8"/>
+    <path d="M29.0 67v4"/>
+    <path d="M34.25 63v12"/>
+    <path d="M39.5 57v24"/>
+    <path d="M44.75 52v34"/>
+    <path d="M50.0 58v22"/>
+    <path d="M55.25 65v8"/>
+    <path d="M60.5 60v18"/>
+    <path d="M65.75 64v10"/>
+    <path d="M71.0 67v4"/>
+    <path d="M76.25 65v8"/>
+    </g></g>
+    <rect x="131" y="21" width="138" height="106" rx="10" fill="#5c2946"/>
+    <rect x="131" y="18" width="138" height="106" rx="10" fill="url(#wood)"/>
+    <rect x="135" y="22" width="130" height="98" rx="7" fill="#f88570" stroke="#ffcc93" stroke-width="2"/>
+    <path d="M143 24H257M144 118H255" stroke="#ffb486" stroke-width="1.5"/>
+    <rect x="139" y="126" width="21" height="4" rx="1" fill="#1e1e33"/><rect x="241" y="126" width="21" height="4" rx="1" fill="#1e1e33"/>
+    <g transform="translate(189 71)">
+      <circle cy="3" r="45" fill="#aa475c"/><circle r="45" fill="url(#vinyl)" stroke="#241934" stroke-width="2"/>
+      <circle r="18" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <circle r="20" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <circle r="23" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <circle r="25" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <circle r="27" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <circle r="29" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <circle r="32" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <circle r="34" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <circle r="36" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <circle r="38" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <circle r="41" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <circle r="43" fill="none" stroke="#b48ead" opacity=".32" stroke-width=".7"/>
+      <path d="M0 0L-41 -17A44 44 0 0 1 -21 -39ZM0 0L41 17A44 44 0 0 1 21 39Z" fill="url(#shine)"/>
+      <path d="M-39 -8A40 40 0 0 1 -12 -38M39 8A40 40 0 0 1 12 38" stroke="#f3cce4" stroke-width="1.3" stroke-linecap="round" opacity=".52" fill="none"/>
+      <circle r="15.5" fill="#fb5176" stroke="#ffbf90" stroke-width="1.3"/>
+      <path d="M-14 3Q-6 -5 0 1T14 -4A14.5 14.5 0 0 1 -14 3" fill="#ffb76f"/>
+      <circle r="3" fill="#2b2138" stroke="#ffe5b4" stroke-width="1.5"/>
+    </g>
+    <circle cx="249" cy="38" r="10.5" fill="#482642"/><circle cx="249" cy="38" r="7.5" fill="#271c39" stroke="#ffc78a" stroke-width="1.4"/>
+    <path d="M250 36L243 78L224 96" fill="none" stroke="#753950" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M249 36L242 76L223 94" fill="none" stroke="#fff1cd" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <g transform="translate(224 94) rotate(46)"><rect x="-4" y="-8" width="8" height="15" rx="2" fill="#271d3a"/><path stroke="#ffc488" stroke-width="3" d="M-3 2H3"/></g>
+    <rect x="247" y="61" width="11" height="26" rx="3" fill="#b54a5c"/><path d="M252.5 64V84" stroke="#652f4d" stroke-width="2"/><rect x="248" y="70" width="9" height="5" rx="1" fill="#ffdfaa"/>
+    <circle cx="250" cy="105" r="7" fill="#35213d" stroke="#ffd28d" stroke-width="1.5"/><path d="M250 104L253 101" stroke="#ffbd81" stroke-width="2"/>
+    <path d="M145 110h12m-12 -4h8" stroke="#823044" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M0 137H400" stroke="#6b3350" stroke-width="1.3"/>
+    </g>
+  </g>
+  <rect x=".6" y=".6" width="398.8" height="440.8" rx="17" stroke="#324950" stroke-width="1.2" fill="none"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f3faf9" letter-spacing="-.1">
+    <text x="22" y="180" font-size="29" font-weight="700" letter-spacing="-1">Song Next Door</text>
+    <text x="22" y="206" font-size="14.2" font-weight="700" fill="#ff9fb7" letter-spacing=".05">Python · TypeScript · Recommender systems</text>
+    <text x="22" y="236" font-size="16.5" fill="#cedde3" letter-spacing="-.15">Pick a song and get five suggestions.</text>
+    <text x="22" y="258" font-size="16.5" fill="#cedde3" letter-spacing="-.15">See why each one made the list.</text>
+    <path d="M22 276H378" stroke="#304650" stroke-linecap="round"/>
+    <text x="22" y="303" font-size="15.8" font-weight="700" letter-spacing="-.25">Next song in the top five · offline test</text>
+    <text x="22" y="330" font-size="14.5" fill="#cedde3">Song Next Door</text>
+    <rect x="155" y="316" width="142" height="10" rx="4" fill="#3e515d"/>
+    <rect x="155" y="316" width="121.17" height="10" rx="4" fill="#ff9fb7"/>
+    <text x="377" y="330" font-size="15" font-weight="700" text-anchor="end">12.8%</text>
+    <text x="22" y="355" font-size="14.5" fill="#cedde3">Same singer</text>
+    <rect x="155" y="341" width="142" height="10" rx="4" fill="#3e515d"/>
+    <rect x="155" y="341" width="47.33" height="10" rx="4" fill="#c17d99"/>
+    <text x="377" y="355" font-size="15" font-weight="700" text-anchor="end">5.0%</text>
+    <rect x="20" y="379" width="360" height="44" rx="10" fill="#462a40"/>
+    <text x="37" y="407" font-size="16.5" font-weight="700" fill="#ff9fb7" letter-spacing="-.22">Find your next song</text>
+    <path d="M345 407l13 -13m-11 0h11v11" fill="none" stroke="#ff9fb7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
