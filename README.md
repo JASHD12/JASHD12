@@ -1,11 +1,13 @@
 <picture>
-  <source media="(max-width: 760px)" srcset="assets/portfolio/summit-mobile.svg">
-  <img width="100%" src="assets/portfolio/summit.svg" alt="Jashdeep Singh · Software Engineer · Backend systems and applied AI">
+  <source media="(max-width: 980px)" srcset="assets/portfolio/summit-mobile.svg">
+  <img width="100%" src="assets/portfolio/summit.svg" alt="Jashdeep Singh, AI &amp; ML Engineer · AI agents · Forecasting · Backend &amp; cloud">
 </picture>
 
-I’ve spent **3+ years** building software in Java, Go and Python. At Paytm Money, I made retries safe for APIs handling **50,000+ mutual fund orders a month**.
+At Paytm Money, I built a text-to-SQL service that cut the wait for a data query from a few hours to **under a minute** for two teams.
 
-Open to full-time roles in **India and Germany** across backend engineering, AI, machine learning and data science.
+I also built Java and Spring Boot APIs for **100,000+ portfolio syncs a month** and automated deployments on AWS EKS.
+
+Open to full-time AI, ML, data science, backend and cloud roles in **India and Germany**.
 
 <p>
   <a href="mailto:jashdeep188@gmail.com"><img src="assets/portfolio/contact.svg" alt="Email Jashdeep"></a> &nbsp;
