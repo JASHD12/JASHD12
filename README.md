@@ -15,28 +15,28 @@ Open to full-time roles in **India and Germany** across backend engineering, AI,
 ## Live projects
 
 <p align="center">
-  <a href="https://listen.song-nextdoor.workers.dev/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/song-night.svg">
-    <img src="assets/portfolio/song.svg" width="400" alt="Try Song Next Door. Pick a song and get five recommendations with reasons. In an offline test on 12,000 Indian songs, the next song appeared in the top five 12.8% of the time, versus 5.0% for popular songs by the same singer."></picture></a> &nbsp;
-  <a href="https://jash700-datapilot-api.hf.space/?tour=1"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/delivery-night.svg">
-    <img src="assets/portfolio/delivery.svg" width="400" alt="Try DataPilot, a delivery analyst built with FastAPI, DuckDB and scikit-learn. Among 400 historical orders, checking the 40 tightest delivery deadlines caught 6 of 11 late orders. Logistic regression caught 1."></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://jashd12.github.io/forecast-arena/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/power-night.svg">
-    <img src="assets/portfolio/power.svg" width="400" alt="Open Forecast Arena, a live benchmark. On 276 replayed German electricity questions, Brier scores were 0.1663 for boosted trees and 0.2378 for QLoRA-tuned Qwen. Lower is better."></picture></a> &nbsp;
   <a href="https://jashd12.github.io/oncecall/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/oncecall-mobile-night.svg">
-    <img src="assets/portfolio/oncecall-mobile.svg" width="400" alt="Replay OnceCall’s simulated payment. After a lost reply, the direct retry pays twice. The proxy uses the bank’s idempotency key to keep it to one payment. Python and MCP."></picture></a>
+    <img src="assets/portfolio/oncecall-mobile.svg" width="400" alt="Replay OnceCall’s simulated payment. After a lost reply, the direct retry pays twice. The proxy uses the bank’s idempotency key to keep it to one payment. Python and MCP."></picture></a> &nbsp;
+  <a href="https://jashd12.github.io/forecast-arena/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/power-night.svg">
+    <img src="assets/portfolio/power.svg" width="400" alt="Open Forecast Arena, a live benchmark. On 276 replayed German electricity questions, Brier scores were 0.1663 for boosted trees and 0.2378 for QLoRA-tuned Qwen. Lower is better."></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/JASHD12/song-next-door"><picture><source media="(max-width: 760px)" srcset="assets/portfolio/song-code-mobile.svg"><img src="assets/portfolio/song-code.svg" alt="Song Next Door source code"></picture></a>
-  <a href="https://github.com/JASHD12/datapilot"><picture><source media="(max-width: 760px)" srcset="assets/portfolio/dp-mobile.svg"><img src="assets/portfolio/dp.svg" alt="DataPilot source code"></picture></a>
-  <a href="https://github.com/JASHD12/forecast-arena"><picture><source media="(max-width: 760px)" srcset="assets/portfolio/fa-mobile.svg"><img src="assets/portfolio/fa.svg" alt="Forecast Arena source code"></picture></a>
+  <a href="https://jash700-datapilot-api.hf.space/?tour=1"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/delivery-night.svg">
+    <img src="assets/portfolio/delivery.svg" width="400" alt="Try DataPilot, a delivery analyst built with FastAPI, DuckDB and scikit-learn. Among 400 historical orders, checking the 40 tightest delivery deadlines caught 6 of 11 late orders. Logistic regression caught 1."></picture></a> &nbsp;
+  <a href="https://listen.song-nextdoor.workers.dev/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/song-night.svg">
+    <img src="assets/portfolio/song.svg" width="400" alt="Try Song Next Door. Pick a song and get five recommendations with reasons. In an offline test on 12,000 Indian songs, the next song appeared in the top five 12.8% of the time, versus 5.0% for popular songs by the same singer."></picture></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/JASHD12/oncecall"><picture><source media="(max-width: 760px)" srcset="assets/portfolio/oc-mobile.svg"><img src="assets/portfolio/oc.svg" alt="OnceCall source code"></picture></a>
+  <a href="https://github.com/JASHD12/forecast-arena"><picture><source media="(max-width: 760px)" srcset="assets/portfolio/fa-mobile.svg"><img src="assets/portfolio/fa.svg" alt="Forecast Arena source code"></picture></a>
+  <a href="https://github.com/JASHD12/datapilot"><picture><source media="(max-width: 760px)" srcset="assets/portfolio/dp-mobile.svg"><img src="assets/portfolio/dp.svg" alt="DataPilot source code"></picture></a>
+  <a href="https://github.com/JASHD12/song-next-door"><picture><source media="(max-width: 760px)" srcset="assets/portfolio/song-code-mobile.svg"><img src="assets/portfolio/song-code.svg" alt="Song Next Door source code"></picture></a>
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@ Open to full-time roles in **India and Germany** across backend engineering, AI,
   <source media="(max-width: 980px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/career-mobile-night.svg">
   <source media="(max-width: 980px)" srcset="assets/portfolio/career-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/career-night.svg">
-  <img src="assets/portfolio/career.svg" width="100%" alt="Read my work history. Paytm Money, Software Engineer, Jan 2025 – Sep 2026. Built APIs for 100,000+ portfolio syncs per month. MAQ Software, Software Engineer 1, Nov 2023 – Nov 2024. Automated reporting to save about 15 hours a week. Advantage Club, intern then Software Developer, Jan – Sep 2023. Cut award email processing time by 60%."></picture></a>
+  <img src="assets/portfolio/career.svg" width="100%" alt="Read the full work history. Paytm Money, Software Engineer, Jan 2025 – Sep 2026. My English and Hindi voice agent handled 5,000+ conversations in a busy month, about 75% without human help. MAQ Software, Software Engineer 1, Nov 2023 – Nov 2024. My demand forecast had about 25% lower error than a US client’s previous method. Advantage Club, Software Developer, full-time, Jul – Sep 2023. Built React and TypeScript survey forms for slower devices. Software Developer Intern, Jan – Jun 2023. Cut runtime of the Python award email import by 60%."></picture></a>
 </p>
 
 ## Background
